@@ -1,0 +1,601 @@
+OrderID,OrderDate,Region,ProductCategory,SalesChannel,PaymentMethod,Quantity,UnitPrice,DiscountPct,ShippingCost,OrderTotal,DeliveryDays,CustomerAge,CustomerRating,OrderTags
+ORD-10000,2025-03-07,Europe,Electronics,Web Desktop,Digital Wallet,6,812.21,5.0,0.0,4629.6,2.3, 67 ,4.8,Promo
+ORD-10001,2025-01-13,North America,Electronics,Mobile App,Bank Transfer,7,364.39,0.0,0.0,2550.73,3.8,missing,4.6,Promo;Express;Bulk
+ORD-10002,2025-10-20,Asia-Pacific,Books,Social Commerce,Credit Card,4,19.44,10.0,23.19,93.17,5.3, 54 ,,Express;FirstOrder;Promo
+ORD-10003,2025-02-09,North America,Home & Kitchen,Web Desktop,Credit Card,3,81.36,20.0,13.42,208.68,4.5, 61 ,3.7,Gift;Loyalty;VIP
+ORD-10004,2026-01-01,Europe,Home & Kitchen,Social Commerce,Not Specified,2,99.73,0.0,17.62,217.08,5.7, 23 ,3.9,Gift;Loyalty
+ORD-10005,2025-01-03,Asia-Pacific,Home & Kitchen,Web Desktop,Cash on Delivery,6,138.96,20.0,0.0,667.01,4.3, 20 ,4.9,Express;FirstOrder;Gift
+ORD-10006,2025-10-01,Latin America,Sports,Web Desktop,Bank Transfer,1,54.78,0.0,8.94,63.72,3.7, 44 ,,Bulk;Express;Loyalty
+ORD-10007,2025-05-18,MENA,Fashion,Web Desktop,Cash on Delivery,2,57.91,0.0,8.76,124.58,3.9, 24 ,4.2,Promo
+ORD-10008,2025-05-19,Europe,Books,Mobile App,Credit Card,4,N/A,0.0,9.5,162.94,2.8, 36 ,4.7,Bulk;Loyalty
+ORD-10009,2025-09-25,Europe,Fashion,Mobile App,Digital Wallet,4,76.54,5.0,0.0,290.85,4.5,missing,3.7,Loyalty;Bulk;Promo
+ORD-10010,2025-12-02,Latin America,Home & Kitchen,Mobile App,Not Specified,4,88.9,15.0,0.0,302.26,6.6, 58 ,3.8,FirstOrder;VIP
+ORD-10011,2025-09-23,Asia-Pacific,Electronics,Web Desktop,Bank Transfer,2,196.34,10.0,0.0,353.41,5.8, 34 ,4.9,Gift
+ORD-10012,2025-03-16,Europe,Sports,Social Commerce,Digital Wallet,2,168.97,0.0,0.0,337.94,5.8, 43 ,3.8,Loyalty;Promo;Bulk
+ORD-10013,2026-06-16,Latin America,Electronics,Mobile App,Credit Card,2,218.32,0.0,0.0,436.64,5.2, 29 ,3.8,Promo
+ORD-10014,2025-01-30,North America,Fashion,Web Desktop,Cash on Delivery,3,77.14,10.0,16.8,225.08,4.9, 55 ,4.1,Gift
+ORD-10015,2026-06-29,North America,Fashion,Mobile App,Digital Wallet,5,116.81,5.0,0.0,554.85,4.6, 41 ,3.7,VIP
+ORD-10016,2025-10-10,Latin America,Beauty,Web Desktop,,2,64.93,10.0,22.94,139.81,, 54 ,5.0,Promo;Loyalty;Bulk
+ORD-10017,2025-12-21,Asia-Pacific,Electronics,Social Commerce,Cash on Delivery,1,456.92,0.0,0.0,456.92,2.4, 60 ,3.9,VIP;FirstOrder
+ORD-10018,2025-07-21,MENA,Electronics,Web Desktop,Credit Card,5,458.64,10.0,0.0,2063.88,2.7, 63 ,4.2,Express;FirstOrder;VIP
+ORD-10019,2025-06-18,North America,Sports,Social Commerce,Digital Wallet,7,68.77,0.0,0.0,481.39,6.2, 55 ,4.3,Gift;VIP
+ORD-10020,2026-03-28,MENA,Home & Kitchen,Mobile App,Credit Card,6,92.07,0.0,0.0,552.42,3.3, 51 ,3.4,Promo;FirstOrder
+ORD-10021,2025-04-04,MENA,Electronics,Web Desktop,Credit Card,5,321.88,5.0,0.0,1528.93,5.6, 27 ,5.0,Promo;Bulk;VIP
+ORD-10022,2025-10-07,North America,Beauty,Social Commerce,Not Specified,3,8.0,10.0,23.62,45.22,2.4, 50 ,5.0,Express;Bulk;Gift
+ORD-10023,2026-01-06,N/A,Sports,Mobile App,Cash on Delivery,2,95.15,10.0,12.92,184.19,4.0, 42 ,4.5,VIP
+ORD-10024,2025-02-28,North America,Electronics,Social Commerce,Bank Transfer,5,387.14,0.0,0.0,1935.7,2.7, 36 ,5.0,Express;Gift;FirstOrder
+ORD-10025,2025-07-09,Latin America,Electronics,Mobile App,Bank Transfer,5,390.13,5.0,0.0,1853.12,5.7, 40 ,4.4,Loyalty;FirstOrder
+ORD-10026,2025-12-12,North America,Books,Web Desktop,Cash on Delivery,6,25.53,0.0,13.14,166.32,8.1, 44 ,4.2,Gift
+ORD-10027,2025-03-05,North America,Fashion,Web Desktop,Digital Wallet,1,89.19,5.0,8.11,92.84,2.2, 20 ,,Loyalty;Express
+ORD-10028,2026-04-07,North America,Beauty,Web Desktop,Credit Card,2,59.07,15.0,15.95,116.37,5.0, 24 ,5.0,Promo;Express;Bulk
+ORD-10029,2026-03-16,Europe,Fashion,Web Desktop,Digital Wallet,5,138.96,10.0,0.0,625.32,3.0, 32 ,4.8,Gift;Bulk
+ORD-10030,2025-02-08,Europe,Electronics,Mobile App,Credit Card,7,433.06,5.0,0.0,2879.85,5.8, 57 ,5.0,Gift;Loyalty
+ORD-10031,2025-07-02,Europe,Electronics,Mobile App,Digital Wallet,6,558.14,0.0,0.0,3348.84,7.5, 54 ,4.6,VIP;Loyalty
+ORD-10032,2025-06-09,MENA,Home & Kitchen,Social Commerce,Digital Wallet,6,99.76,0.0,0.0,598.56,3.5,missing,5.0,Express;VIP;Promo
+ORD-10033,2025-09-03,Europe,Sports,Mobile App,Credit Card,6,132.28,15.0,0.0,674.63,6.3, 61 ,4.1,FirstOrder;Promo
+ORD-10034,2025-04-30,MENA,Electronics,Web Desktop,Digital Wallet,7,458.08,0.0,0.0,3206.56,4.3, 24 ,4.7,Loyalty;Bulk;VIP
+ORD-10035,2025-01-28,Europe,Home & Kitchen,Web Desktop,Credit Card,1,121.84,10.0,8.41,118.07,3.2, 59 ,5.0,Bulk;Promo;FirstOrder
+ORD-10036,2025-06-26,Europe,Home & Kitchen,Marketplace,Credit Card,6,N/A,0.0,8.1,209.1,3.8, 39 ,4.2,Promo;VIP
+ORD-10037,2026-05-05,North America,Sports,Web Desktop,Credit Card,2,49.39,0.0,17.26,116.04,6.6, 54 ,3.3,Promo;Express;Gift
+ORD-10038,2025-08-26,North America,Electronics,Web Desktop,Bank Transfer,4,487.3,15.0,0.0,1656.82,5.3,missing,5.0,Loyalty;FirstOrder;Bulk
+ORD-10039,2026-05-21,North America,Books,Marketplace,Credit Card,5,26.52,10.0,15.98,135.32,4.4, 57 ,3.2,Bulk
+ORD-10040,2026-05-02,Asia-Pacific,Home & Kitchen,Mobile App,Bank Transfer,3,121.02,0.0,0.0,363.06,4.2, 66 ,5.0,Loyalty
+ORD-10041,2026-02-15,Latin America,Books,Marketplace,Cash on Delivery,2,19.05,20.0,11.37,41.85,3.4, 19 ,,Bulk;Promo;Loyalty
+ORD-10042,2025-12-24,North America,Books,Mobile App,Bank Transfer,2,28.24,15.0,21.19,69.2,5.7, 50 ,4.1,Loyalty;FirstOrder
+ORD-10043,2025-01-08,Latin America,Beauty,Web Desktop,Digital Wallet,7,66.04,10.0,0.0,416.05,8.5, 62 ,2.6,VIP
+ORD-10044,2025-10-23,Europe,Home & Kitchen,Web Desktop,Digital Wallet,1,247.13,5.0,21.61,256.38,4.2, 40 ,4.4,FirstOrder;VIP;Bulk
+ORD-10045,2025-08-31,North America,Books,Social Commerce,Cash on Delivery,4,27.07,0.0,20.04,128.32,2.6, 28 ,3.9,Loyalty;Bulk;Promo
+ORD-10046,2025-06-05,North America,Electronics,Web Desktop,Bank Transfer,1,377.51,0.0,0.0,377.51,5.2, 65 ,,Promo;FirstOrder;Express
+ORD-10047,2025-01-25,North America,Home & Kitchen,Mobile App,Cash on Delivery,4,152.68,10.0,0.0,549.65,5.5, 26 ,4.5,VIP;Loyalty;Bulk
+ORD-10048,2026-02-27,North America,Electronics,Mobile App,Credit Card,6,618.49,0.0,0.0,3710.94,6.5, 66 ,3.2,FirstOrder;Gift
+ORD-10049,2026-03-25,North America,Fashion,Web Desktop,Credit Card,6,163.5,15.0,0.0,833.85,2.3,missing,5.0,FirstOrder
+ORD-10050,2025-05-07,Latin America,Electronics,Mobile App,Bank Transfer,2,510.68,25.0,0.0,766.02,5.1, 46 ,4.9,Loyalty
+ORD-10051,2026-01-23,Latin America,Beauty,Mobile App,Credit Card,7,22.31,10.0,6.18,146.73,3.0, 29 ,3.4,Bulk;Loyalty
+ORD-10052,2025-05-16,Asia-Pacific,Electronics,Mobile App,Credit Card,3,415.39,0.0,0.0,1246.17,7.0, 32 ,3.7,Express
+ORD-10053,2025-12-14,Asia-Pacific,Fashion,Social Commerce,Digital Wallet,4,43.66,0.0,17.48,192.12,5.9, 19 ,3.7,Gift;FirstOrder;Express
+ORD-10054,2025-05-11,Europe,Books,Mobile App,Credit Card,7,15.9,0.0,6.35,117.65,4.2,missing,5.0,VIP;Loyalty
+ORD-10055,2025-09-24,North America,Electronics,Mobile App,Digital Wallet,4,736.32,10.0,0.0,2650.75,2.3, 28 ,4.8,FirstOrder;Bulk
+ORD-10056,2025-12-25,Europe,Fashion,Web Desktop,Credit Card,6,71.27,0.0,0.0,427.62,8.0, 64 ,2.9,Loyalty
+ORD-10057,2026-04-30,MENA,Fashion,Social Commerce,Digital Wallet,1,58.52,0.0,9.94,68.46,4.2, 63 ,4.6,Gift
+ORD-10058,2026-03-30,Europe,Sports,Social Commerce,Credit Card,6,186.25,0.0,0.0,1117.5,6.2, 50 ,3.3,Loyalty;Gift
+ORD-10059,2026-06-24,Europe,Sports,Web Desktop,Digital Wallet,7,121.88,10.0,0.0,767.84,1.0, 57 ,4.6,Promo
+ORD-10060,2025-04-11,Europe,Books,Social Commerce,Digital Wallet,1,13.98,10.0,6.54,19.12,, 31 ,5.0,FirstOrder
+ORD-10061,2025-12-17,North America,Books,Mobile App,Credit Card,7,28.27,10.0,5.2,183.3,5.9, 55 ,,Loyalty
+ORD-10062,2025-04-21,MENA,Fashion,Mobile App,Credit Card,4,35.03,0.0,22.7,162.82,1.0, 42 ,,Loyalty
+ORD-10063,2025-02-23,MENA,Home & Kitchen,Web Desktop,Credit Card,1,86.52,10.0,18.53,96.4,5.0, 23 ,,Express;Bulk
+ORD-10064,2025-02-11,Latin America,Electronics,Mobile App,Bank Transfer,6,447.65,20.0,0.0,2148.72,, 52 ,5.0,Promo;Gift
+ORD-10065,2025-10-15,Asia-Pacific,Electronics,Web Desktop,Credit Card,3,8.0,20.0,19.67,38.87,1.8, 32 ,5.0,Bulk;FirstOrder
+ORD-10066,2026-03-17,MENA,Books,Marketplace,Bank Transfer,2,36.19,25.0,10.07,64.35,4.3, 38 ,3.8,VIP;FirstOrder;Express
+ORD-10067,2025-07-07,Europe,Home & Kitchen,Web Desktop,,7,153.44,20.0,0.0,859.26,3.9, 20 ,4.5,Express;Gift
+ORD-10068,2025-07-16,North America,Beauty,Mobile App,Digital Wallet,3,72.83,10.0,16.33,212.97,3.4, 47 ,4.8,VIP
+ORD-10069,2026-04-10,MENA,Home & Kitchen,Social Commerce,Digital Wallet,5,114.97,0.0,0.0,574.85,3.4, 29 ,4.5,VIP;Bulk
+ORD-10070,2025-01-21,North America,Electronics,Web Desktop,Credit Card,3,491.13,25.0,0.0,1105.04,2.9, 67 ,5.0,Bulk;VIP
+ORD-10071,2025-07-15,Europe,Home & Kitchen,Web Desktop,Credit Card,3,79.37,0.0,14.23,252.34,3.1, 23 ,4.2,Loyalty;Bulk
+ORD-10072,2025-10-13,North America,Home & Kitchen,Social Commerce,Digital Wallet,4,83.28,5.0,0.0,316.46,4.4, 24 ,5.0,Loyalty
+ORD-10073,2026-04-21,Latin America,Electronics,Mobile App,Credit Card,3,434.35,20.0,0.0,1042.44,, 49 ,4.7,Gift;Promo;VIP
+ORD-10074,2026-02-08,Asia-Pacific,Fashion,Mobile App,Credit Card,4,85.16,25.0,0.0,255.48,2.1, 51 ,3.8,Promo;FirstOrder
+ORD-10075,2025-10-04,North America,Books,Web Desktop,Digital Wallet,5,27.63,0.0,22.22,160.37,3.4, 53 ,4.6,Promo;Loyalty;FirstOrder
+ORD-10076,2025-02-01,Asia-Pacific,Home & Kitchen,Mobile App,Credit Card,4,219.64,20.0,0.0,702.85,4.7, 61 ,4.8,Promo
+ORD-10077,2026-04-20,Europe,Fashion,Web Desktop,Credit Card,5,74.71,0.0,0.0,373.55,6.7, 24 ,4.3,VIP
+ORD-10078,2025-08-09,Europe,Beauty,Marketplace,Credit Card,6,64.42,0.0,0.0,386.52,6.7, 44 ,5.0,FirstOrder;VIP;Loyalty
+ORD-10079,2025-07-18,MENA,Electronics,Mobile App,Digital Wallet,2,478.22,0.0,0.0,956.44,4.4, 40 ,3.8,Promo;Gift;Express
+ORD-10080,2026-06-15,North America,Fashion,Social Commerce,Cash on Delivery,1,89.83,10.0,9.71,90.56,4.7, 42 ,3.4,Promo;Bulk
+ORD-10081,2026-02-18,North America,Beauty,Web Desktop,,4,63.63,0.0,0.0,254.52,1.9, 19 ,5.0,Loyalty
+ORD-10082,2026-06-12,Europe,Fashion,Social Commerce,Credit Card,5,23.77,10.0,17.64,124.6,4.6, 34 ,4.1,VIP;Loyalty;Gift
+ORD-10083,2025-02-20,Asia-Pacific,Fashion,Mobile App,Not Specified,6,64.96,5.0,0.0,370.27,1.1, 56 ,4.8,Gift;Express;Promo
+ORD-10084,2025-01-24,North America,Fashion,Mobile App,Credit Card,4,122.88,0.0,0.0,491.52,3.8, 44 ,5.0,Bulk;Express
+ORD-10085,2025-11-08,Europe,Electronics,Mobile App,Credit Card,6,363.84,10.0,0.0,1964.74,2.1,missing,4.2,Promo;Gift
+ORD-10086,2025-11-18,North America,Sports,Marketplace,Bank Transfer,2,153.91,10.0,0.0,277.04,3.1, 55 ,3.8,VIP;Promo
+ORD-10087,2025-04-07,Latin America,Beauty,Mobile App,Cash on Delivery,5,64.95,5.0,0.0,308.51,4.7, 67 ,3.7,Promo;Express
+ORD-10088,2025-07-03,North America,Beauty,Mobile App,Cash on Delivery,5,8.0,0.0,18.71,58.71,4.9, 56 ,4.8,FirstOrder;Promo;VIP
+ORD-10089,2026-04-08,Asia-Pacific,Fashion,Mobile App,Digital Wallet,6,38.54,15.0,13.23,209.78,6.8, 47 ,3.9,Express;VIP
+ORD-10090,2026-05-01,Europe,Home & Kitchen,Mobile App,Credit Card,1,98.98,10.0,10.73,99.81,4.9, 49 ,3.9,Loyalty;Promo
+ORD-10091,2025-12-10,North America,Sports,Mobile App,Cash on Delivery,5,85.04,25.0,0.0,318.9,3.6, 62 ,3.3,Bulk;Loyalty
+ORD-10092,2026-03-03,Latin America,Beauty,Web Desktop,Credit Card,4,44.71,0.0,23.15,201.99,5.7, 49 ,4.6,Bulk;FirstOrder
+ORD-10093,2025-12-19,North America,Beauty,Web Desktop,,6,45.08,25.0,0.0,202.86,1.5, 54 ,4.3,Loyalty;Bulk
+ORD-10094,2025-06-14,North America,Home & Kitchen,Mobile App,Credit Card,6,89.99,20.0,0.0,431.95,7.5, 58 ,4.3,FirstOrder
+ORD-10095,2026-02-12,Europe,Beauty,Mobile App,Bank Transfer,3,39.92,20.0,5.97,101.78,1.0, 57 ,4.8,Gift;FirstOrder
+ORD-10096,2025-03-04,North America,Sports,Mobile App,Credit Card,4,21.4,5.0,9.46,90.78,5.7, 22 ,,Loyalty
+ORD-10097,2026-03-14,MENA,Books,Web Desktop,Cash on Delivery,1,50.99,15.0,20.74,64.08,5.5, 19 ,3.8,VIP;Gift
+ORD-10098,2025-02-27,Latin America,Electronics,Mobile App,Bank Transfer,1,666.0,5.0,0.0,632.7,3.4, 45 ,4.8,Loyalty;Express;VIP
+ORD-10099,2025-12-03,North America,Beauty,Mobile App,Digital Wallet,1,73.74,15.0,17.74,80.42,3.7, 24 ,,Gift;Express
+ORD-10100,2025-11-24,Asia-Pacific,Sports,Web Desktop,Digital Wallet,5,114.65,0.0,0.0,573.25,1.8, 67 ,,Express;Bulk;FirstOrder
+ORD-10101,2025-11-16,Europe,Electronics,Web Desktop,Credit Card,5,251.84,15.0,0.0,1070.32,4.7, 45 ,4.7,Bulk
+ORD-10102,2025-05-31,North America,Fashion,Social Commerce,Credit Card,7,169.38,0.0,0.0,1185.66,5.5, 34 ,5.0,Bulk;Promo
+ORD-10103,2025-09-06,Europe,Electronics,Web Desktop,Credit Card,1,245.99,0.0,7.95,253.94,3.5, 43 ,4.9,Express;Loyalty
+ORD-10104,2026-06-02,N/A,Sports,Web Desktop,Bank Transfer,6,190.24,5.0,0.0,1084.37,5.2, 56 ,3.8,Bulk;FirstOrder
+ORD-10105,2025-02-17,unknown,Fashion,Social Commerce,Digital Wallet,6,94.91,0.0,0.0,569.46,5.7, 33 ,3.8,FirstOrder
+ORD-10106,2025-12-27,North America,Fashion,Mobile App,Credit Card,2,52.2,0.0,17.97,122.37,3.1, 40 ,4.7,Loyalty;FirstOrder;Bulk
+ORD-10107,2026-06-18,MENA,Books,Mobile App,,2,17.89,10.0,14.22,46.42,6.0, 63 ,3.4,Express;FirstOrder
+ORD-10108,2026-04-28,Asia-Pacific,Sports,Web Desktop,Credit Card,6,97.64,10.0,0.0,527.26,5.3, 32 ,4.9,Gift;FirstOrder
+ORD-10109,2025-02-10,Europe,Electronics,Mobile App,Cash on Delivery,6,302.69,15.0,0.0,1543.72,4.6, 46 ,5.0,FirstOrder;Promo
+ORD-10110,2025-05-06,North America,Sports,Mobile App,Credit Card,6,47.92,20.0,0.0,230.02,5.9, 37 ,3.8,Express;Gift
+ORD-10111,2025-09-17,MENA,Fashion,Mobile App,Cash on Delivery,3,98.88,0.0,0.0,296.64,5.0, 24 ,2.9,Loyalty
+ORD-10112,2026-05-08,Latin America,Electronics,Social Commerce,Digital Wallet,6,249.69,10.0,0.0,1348.33,, 58 ,4.1,Loyalty;FirstOrder
+ORD-10113,2026-01-02,Latin America,Home & Kitchen,Mobile App,Digital Wallet,1,184.07,0.0,13.25,197.32,3.3, 34 ,,FirstOrder;VIP
+ORD-10114,2025-02-19,Asia-Pacific,Fashion,Mobile App,Bank Transfer,7,77.76,10.0,0.0,489.89,4.9, 49 ,4.0,Promo;Gift
+ORD-10115,2026-01-17,North America,Books,Web Desktop,Credit Card,3,29.37,0.0,10.79,98.9,6.5, 26 ,4.8,VIP;Express;Promo
+ORD-10116,2026-01-05,Europe,Beauty,Mobile App,Credit Card,2,56.92,0.0,8.25,122.09,4.8, 55 ,5.0,Express
+ORD-10117,2025-08-18,Europe,Electronics,Mobile App,Not Specified,1,345.04,15.0,0.0,293.28,3.8, 61 ,4.0,FirstOrder
+ORD-10118,2025-02-05,North America,Fashion,Web Desktop,Cash on Delivery,6,80.58,10.0,0.0,435.13,4.6, 35 ,5.0,FirstOrder;Gift;Loyalty
+ORD-10119,2026-01-13,North America,Books,  mobile app ,Credit Card,2,29.73,0.0,5.96,65.42,2.4, 18 ,5.0,Loyalty;VIP;Gift
+ORD-10120,2026-04-24,MENA,Fashion,Mobile App,Credit Card,1,164.83,10.0,7.08,155.43,6.5, 33 ,3.0,Bulk;VIP
+ORD-10121,2026-05-09,North America,Books,Mobile App,Credit Card,2,12.22,0.0,12.59,37.03,7.0, 61 ,3.8,Gift;Bulk
+ORD-10122,2025-07-22,Asia-Pacific,Fashion,Mobile App,Not Specified,4,59.35,10.0,14.68,228.34,7.5, 27 ,,Loyalty;Promo;Gift
+ORD-10123,2025-03-03,Europe,Electronics,Social Commerce,Credit Card,7,344.66,15.0,0.0,2050.73,, 27 ,5.0,Bulk
+ORD-10124,2025-07-14,North America,Fashion,Mobile App,Credit Card,5,39.8,0.0,19.13,218.13,3.3,missing,3.7,Bulk
+ORD-10125,2025-10-21,Europe,Fashion,Web Desktop,Credit Card,4,37.12,5.0,11.84,152.9,4.2, 29 ,4.3,Promo
+ORD-10126,2025-08-10,MENA,Beauty,Mobile App,Cash on Delivery,4,20.02,5.0,7.33,83.41,3.7, 36 ,4.1,FirstOrder
+ORD-10127,2025-03-02,North America,Home & Kitchen,Marketplace,Digital Wallet,4,133.75,10.0,0.0,481.5,5.2, 35 ,3.7,Express;FirstOrder;Gift
+ORD-10128,2025-03-20,North America,Electronics,Mobile App,Credit Card,2,314.86,0.0,0.0,629.72,6.9, 57 ,3.8,Express
+ORD-10129,2026-05-29,Europe,Sports,Social Commerce,Credit Card,1,125.88,10.0,14.67,127.96,1.0, 45 ,5.0,Loyalty;Gift
+ORD-10130,2026-01-04,North America,Home & Kitchen,Web Desktop,Credit Card,2,51.18,15.0,10.66,97.67,5.2, 37 ,4.7,FirstOrder;Bulk;Loyalty
+ORD-10131,2025-04-16,North America,Fashion,Social Commerce,Credit Card,1,51.92,0.0,12.83,64.75,4.9, 61 ,5.0,Promo
+ORD-10132,2025-10-07,Latin America,Beauty,Mobile App,Bank Transfer,6,73.85,5.0,0.0,420.94,5.0, 45 ,4.0,Loyalty;Gift
+ORD-10133,2025-01-02,MENA,Sports,Web Desktop,Credit Card,5,154.77,0.0,0.0,773.85,5.7, 54 ,4.3,Promo;Bulk
+ORD-10134,2025-03-01,Asia-Pacific,Sports,Social Commerce,Credit Card,6,39.18,5.0,11.78,235.11,2.9, 61 ,5.0,Bulk
+ORD-10135,2026-04-16,MENA,Beauty,Mobile App,Digital Wallet,3,71.89,5.0,17.25,222.14,6.1, 48 ,5.0,FirstOrder;Bulk;Gift
+ORD-10136,2025-01-31,North America,Sports,Mobile App,Digital Wallet,4,89.57,10.0,0.0,322.45,5.0, 28 ,,Express;Loyalty
+ORD-10137,2026-01-27,MENA,Beauty,Web Desktop,Credit Card,3,29.28,5.0,14.36,97.81,4.1, 51 ,4.5,VIP;Promo
+ORD-10138,2026-06-27,Europe,Fashion,Mobile App,Digital Wallet,5,108.26,15.0,0.0,460.1,4.5, 45 ,3.8,Loyalty;VIP
+ORD-10139,2026-01-11,North America,Fashion,Mobile App,Cash on Delivery,2,114.21,15.0,10.29,204.45,3.7, 21 ,4.8,Loyalty;Promo;Gift
+ORD-10140,2025-10-17,Europe,Home & Kitchen,Web Desktop,Cash on Delivery,1,8.0,0.0,12.61,20.61,4.6, 30 ,3.4,VIP
+ORD-10141,2025-08-01,Europe,Electronics,Web Desktop,Digital Wallet,6,563.08,10.0,0.0,3040.63,5.5, 59 ,3.5,Promo;Bulk
+ORD-10142,2025-03-30,Latin America,Fashion,Social Commerce,Bank Transfer,2,64.99,10.0,8.78,125.76,2.2, 67 ,4.8,Express;VIP;Promo
+ORD-10143,2025-11-07,Asia-Pacific,Electronics,Marketplace,Credit Card,7,311.95,5.0,0.0,2074.47,3.8, 57 ,3.8,VIP
+ORD-10144,2025-02-24,North America,Electronics,Social Commerce,Credit Card,2,338.55,0.0,0.0,677.1,3.6, 64 ,4.7,Express
+ORD-10145,2025-05-25,North America,Sports,Mobile App,Credit Card,3,169.35,0.0,0.0,508.05,4.4, 34 ,3.9,Bulk;Promo;Gift
+ORD-10146,2025-07-31,MENA,Sports,Web Desktop,Credit Card,6,178.5,15.0,0.0,910.35,3.9, 41 ,3.1,FirstOrder;Gift
+ORD-10147,2025-02-26,North America,Electronics,Mobile App,Digital Wallet,3,463.51,0.0,0.0,1390.53,1.3, 34 ,4.5,Express;Promo
+ORD-10148,2025-10-05,Latin America,Electronics,Web Desktop,Bank Transfer,2,542.43,5.0,0.0,1030.62,5.3, 31 ,4.9,Gift
+ORD-10149,2026-06-07,Latin America,Fashion,Mobile App,Credit Card,3,155.84,25.0,0.0,350.64,6.6, 18 ,4.3,Bulk
+ORD-10150,2025-10-11,Europe,Home & Kitchen,Marketplace,Bank Transfer,6,132.37,10.0,0.0,714.8,3.2, 48 ,5.0,Bulk;Express;Promo
+ORD-10151,2026-05-17,North America,Fashion,Mobile App,Cash on Delivery,2,45.73,0.0,7.85,11166.73,4.7, 47 ,2.7,Gift;Bulk
+ORD-10152,2025-08-24,MENA,Electronics,Mobile App,Credit Card,4,494.44,15.0,0.0,1681.1,3.2, 61 ,4.3,Loyalty;Express
+ORD-10153,2026-01-13,N/A,Books,Marketplace,Credit Card,3,35.12,10.0,14.23,109.05,4.8, 49 ,4.7,Gift;Loyalty;Express
+ORD-10154,2025-02-14,MENA,Home & Kitchen,Web Desktop,Credit Card,3,124.0,15.0,0.0,316.2,4.1, 50 ,4.3,FirstOrder;Express;Gift
+ORD-10155,2025-07-23,N/A,Home & Kitchen,Social Commerce,Cash on Delivery,6,122.01,0.0,0.0,732.06,6.4, 42 ,4.5,VIP;Bulk
+ORD-10156,2025-04-28,Asia-Pacific,Fashion,Social Commerce,Credit Card,5,156.26,20.0,0.0,625.04,3.5,missing,4.9,Gift;Promo
+ORD-10157,2025-09-13,North America,Fashion,Mobile App,Credit Card,1,72.28,10.0,16.41,81.46,5.6, 33 ,,Bulk;Loyalty
+ORD-10158,2025-09-04,MENA,Beauty,Web Desktop,Credit Card,5,33.06,0.0,14.32,179.62,3.2, 59 ,5.0,Bulk;FirstOrder;Loyalty
+ORD-10159,2025-06-17,Europe,Electronics,Marketplace,Credit Card,6,8.0,0.0,12.83,60.83,, 47 ,5.0,Express
+ORD-10160,2026-01-12,Latin America,Electronics,Mobile App,Credit Card,5,548.58,0.0,0.0,2742.9,4.7, 25 ,4.8,FirstOrder
+ORD-10161,2026-04-15,Asia-Pacific,Electronics,Web Desktop,,1,630.38,0.0,0.0,630.38,1.5, 56 ,,Promo;Express;Bulk
+ORD-10162,2026-02-20,North America,Sports,Mobile App,Digital Wallet,4,56.52,0.0,17.51,243.59,2.9, 42 ,3.9,VIP;Loyalty;Bulk
+ORD-10163,2026-02-17,Europe,Home & Kitchen,Web Desktop,Digital Wallet,4,168.89,0.0,0.0,675.56,5.9, 27 ,4.2,VIP
+ORD-10164,2025-10-31,Europe,Beauty,Mobile App,Bank Transfer,1,45.39,20.0,15.53,51.84,3.2, 30 ,4.8,FirstOrder;Loyalty
+ORD-10165,2026-06-06,Latin America,Electronics,Mobile App,Credit Card,6,414.42,10.0,0.0,2237.87,2.0, 45 ,,Loyalty;Bulk
+ORD-10166,2025-03-24,Asia-Pacific,Fashion,Mobile App,Credit Card,2,61.1,5.0,10.31,126.4,1.9, 20 ,4.7,Gift
+ORD-10167,2026-02-23,Asia-Pacific,Sports,Web Desktop,Credit Card,3,114.76,5.0,0.0,327.07,4.6, 47 ,4.0,Loyalty
+ORD-10168,2026-04-25,North America,Fashion,Mobile App,Cash on Delivery,3,112.01,20.0,0.0,268.82,3.5, 22 ,5.0,Promo;Bulk
+ORD-10169,2026-05-25,MENA,Home & Kitchen,Mobile App,Credit Card,7,104.02,5.0,0.0,691.73,4.5, 54 ,3.8,Gift;Express
+ORD-10170,2026-03-27,MENA,Books,Mobile App,Credit Card,7,18.8,5.0,10.65,135.67,1.0, 66 ,5.0,VIP;FirstOrder
+ORD-10171,2025-03-19,North America,Fashion,Mobile App,Digital Wallet,6,46.64,0.0,0.0,279.84,3.0, 56 ,4.6,Loyalty;VIP;Express
+ORD-10172,2025-11-14,Latin America,Beauty,Web Desktop,Credit Card,3,77.78,0.0,23.04,256.38,3.0, 60 ,5.0,Bulk;FirstOrder
+ORD-10173,2025-04-08,North America,Electronics,  mobile app ,Bank Transfer,5,254.39,0.0,0.0,1271.95,5.8, 56 ,4.1,Loyalty;Gift
+ORD-10174,2025-08-25,Asia-Pacific,Fashion,Web Desktop,Credit Card,5,103.69,10.0,0.0,466.61,6.0, 63 ,3.6,Bulk
+ORD-10175,2026-05-27,Asia-Pacific,Fashion,Social Commerce,Digital Wallet,3,38.49,10.0,10.28,114.2,5.6, 26 ,4.3,Bulk
+ORD-10176,2025-10-18,Latin America,Beauty,Mobile App,Credit Card,2,8.0,5.0,17.16,32.36,1.0, 26 ,5.0,FirstOrder;Express
+ORD-10177,2025-01-28,Asia-Pacific,Electronics,Web Desktop,Credit Card,1,303.6,10.0,0.0,273.24,5.9, 29 ,4.4,Gift;Promo;Bulk
+ORD-10178,2025-03-29,MENA,Books,Marketplace,Digital Wallet,4,29.77,0.0,15.84,134.92,6.6, 31 ,4.6,FirstOrder;VIP;Promo
+ORD-10179,2026-05-13,MENA,Sports,Marketplace,Digital Wallet,5,169.78,10.0,0.0,764.01,, 18 ,3.7,Gift
+ORD-10180,2025-09-23,North America,Books,Mobile App,Cash on Delivery,6,36.5,20.0,23.06,198.26,4.9, 31 ,5.0,Express
+ORD-10181,2026-02-09,North America,Fashion,Mobile App,Credit Card,2,93.24,10.0,11.16,178.99,5.2, 53 ,5.0,Gift;FirstOrder
+ORD-10182,2025-04-15,Europe,Fashion,Mobile App,Digital Wallet,5,8.0,15.0,6.45,40.45,3.7, 39 ,4.5,Loyalty
+ORD-10183,2026-05-05,Europe,Books,Mobile App,Cash on Delivery,7,32.74,5.0,16.39,234.11,4.6, 65 ,4.8,Promo;Express
+ORD-10184,2025-09-28,Europe,Home & Kitchen,Marketplace,Digital Wallet,6,46.44,0.0,0.0,278.64,3.0, 59 ,,VIP;Loyalty;Gift
+ORD-10185,2025-05-15,Europe,Electronics,Mobile App,Cash on Delivery,7,279.52,25.0,0.0,1467.48,4.7, 51 ,4.3,Express;FirstOrder
+ORD-10186,2025-08-22,Europe,Sports,Web Desktop,Credit Card,6,204.95,0.0,0.0,1229.7,4.2, 45 ,3.8,VIP;Express
+ORD-10187,2026-03-09,North America,Books,Marketplace,Digital Wallet,4,39.0,0.0,5.34,161.34,4.9, 28 ,4.8,FirstOrder;Express;Gift
+ORD-10188,2025-04-14,MENA,Books,Marketplace,Credit Card,7,14.1,10.0,21.97,110.8,7.8, 47 ,3.7,Gift
+ORD-10189,2025-11-17,North America,Fashion,Web Desktop,Digital Wallet,5,70.09,0.0,0.0,350.45,2.5, 38 ,5.0,VIP;Bulk
+ORD-10190,2025-09-02,Europe,Sports,Mobile App,Credit Card,4,155.27,5.0,0.0,590.03,6.5, 60 ,3.8,FirstOrder;Express;Loyalty
+ORD-10191,2025-12-23,Asia-Pacific,Sports,Web Desktop,Credit Card,6,108.74,5.0,0.0,619.82,4.6, 54 ,3.4,Loyalty
+ORD-10192,2026-01-30,North America,Home & Kitchen,  mobile app ,Digital Wallet,7,122.42,0.0,0.0,856.94,4.4, 37 ,4.1,Loyalty;Bulk;VIP
+ORD-10193,2026-04-22,Asia-Pacific,Sports,Mobile App,Credit Card,3,60.18,20.0,17.08,161.51,1.0, 66 ,5.0,Express;VIP;Promo
+ORD-10194,2025-06-17,Latin America,Beauty,Web Desktop,Credit Card,1,65.11,0.0,10.42,75.53,6.2, 61 ,3.4,Express;FirstOrder
+ORD-10195,2025-01-11,MENA,Home & Kitchen,Mobile App,Credit Card,2,175.56,10.0,0.0,316.01,2.3, 63 ,5.0,VIP
+ORD-10196,2025-11-01,Europe,Home & Kitchen,Mobile App,Cash on Delivery,6,87.8,10.0,0.0,474.12,2.7, 67 ,3.5,Express;Promo;Loyalty
+ORD-10197,2025-03-26,Europe,Fashion,Marketplace,Credit Card,4,11.62,5.0,5.66,49.82,3.9, 28 ,4.0,Promo
+ORD-10198,2026-03-26,North America,Books,Mobile App,Digital Wallet,1,48.75,20.0,21.1,60.1,3.8, 42 ,4.7,VIP
+ORD-10199,2025-07-24,MENA,Fashion,Social Commerce,Credit Card,4,58.0,15.0,19.32,216.52,2.9, 50 ,4.8,Gift;Bulk;Express
+ORD-10200,2025-02-02,North America,Beauty,Mobile App,Credit Card,7,62.59,10.0,0.0,394.32,7.0, 50 ,4.4,Express;Loyalty
+ORD-10201,2025-06-15,Latin America,Beauty,Web Desktop,Digital Wallet,5,34.7,10.0,15.84,171.99,5.6, 65 ,4.3,VIP;FirstOrder;Bulk
+ORD-10202,2026-01-29,North America,Sports,Mobile App,Credit Card,7,79.39,15.0,0.0,472.37,8.8, 57 ,4.6,Gift
+ORD-10203,2026-02-11,Asia-Pacific,Sports,Web Desktop,Cash on Delivery,5,164.28,0.0,0.0,821.4,3.1, 27 ,4.4,Bulk;VIP
+ORD-10204,2025-09-27,North America,Electronics,Web Desktop,Credit Card,1,350.9,20.0,0.0,280.72,39.5, 28 ,5.0,Gift
+ORD-10205,2025-03-22,Latin America,Home & Kitchen,Social Commerce,Digital Wallet,1,182.13,0.0,23.75,205.88,8.0, 29 ,3.4,Gift;Loyalty;Promo
+ORD-10206,2025-09-30,North America,Books,Mobile App,Credit Card,6,36.71,0.0,8.59,228.85,2.2, 36 ,5.0,Express;Loyalty;VIP
+ORD-10207,2025-12-30,Europe,Home & Kitchen,Web Desktop,Digital Wallet,7,105.33,5.0,0.0,700.44,5.0, 22 ,4.2,VIP;FirstOrder
+ORD-10208,2025-05-28,North America,Electronics,Web Desktop,Credit Card,4,461.05,0.0,0.0,1844.2,3.9, 20 ,4.3,FirstOrder
+ORD-10209,2025-09-20,Europe,Electronics,Web Desktop,Bank Transfer,2,547.37,25.0,0.0,821.06,4.0, 50 ,4.5,FirstOrder
+ORD-10210,2025-06-20,Asia-Pacific,Electronics,Marketplace,Credit Card,6,631.54,0.0,0.0,3789.24,1.9,missing,4.3,VIP;Gift;Express
+ORD-10211,2025-07-28,North America,Fashion,Social Commerce,Digital Wallet,2,73.49,0.0,20.8,167.78,,missing,4.4,Promo;VIP
+ORD-10212,2026-04-27,North America,Beauty,Web Desktop,Credit Card,6,53.87,15.0,0.0,274.74,8.0,missing,2.8,FirstOrder;VIP
+ORD-10213,2026-04-12,Europe,Home & Kitchen,Mobile App,Digital Wallet,1,80.19,15.0,9.73,77.89,4.8, 28 ,4.2,Loyalty
+ORD-10214,2026-02-10,Asia-Pacific,Books,Web Desktop,Cash on Delivery,4,36.64,5.0,14.94,154.17,7.2, 42 ,,Express;VIP;Gift
+ORD-10215,2025-06-29,MENA,Electronics,Marketplace,Credit Card,4,427.61,20.0,0.0,1368.35,3.4, 55 ,5.0,Gift;Bulk;Loyalty
+ORD-10216,2025-06-04,Asia-Pacific,Books,Social Commerce,Credit Card,4,11.36,0.0,11.57,57.01,4.7, 21 ,4.1,VIP;Express
+ORD-10217,2026-01-26,Asia-Pacific,Beauty,Web Desktop,Bank Transfer,7,46.09,10.0,0.0,290.37,5.7, 21 ,3.4,Loyalty
+ORD-10218,2025-07-30,Asia-Pacific,Fashion,Web Desktop,,5,79.05,0.0,0.0,395.25,5.6, 62 ,4.2,Gift
+ORD-10219,2025-04-29,Europe,Fashion,Social Commerce,Digital Wallet,5,62.53,0.0,0.0,312.65,, 58 ,4.1,VIP
+ORD-10220,2026-03-11,MENA,Beauty,Social Commerce,Digital Wallet,6,38.03,25.0,22.51,193.64,4.6, 36 ,3.8,Gift;Bulk;VIP
+ORD-10221,2025-01-14,MENA,Electronics,Mobile App,Digital Wallet,4,117.19,25.0,0.0,351.57,, 61 ,5.0,FirstOrder
+ORD-10222,2025-11-27,MENA,Beauty,Mobile App,Credit Card,6,56.0,10.0,0.0,302.4,5.1, 29 ,4.1,Promo;Loyalty
+ORD-10223,2025-06-30,N/A,Beauty,Web Desktop,Cash on Delivery,7,44.56,5.0,0.0,296.32,1.3, 33 ,5.0,Express;Promo
+ORD-10224,2026-05-22,Europe,Beauty,Marketplace,Cash on Delivery,1,73.97,20.0,7.59,66.77,3.4, 39 ,4.4,VIP;Gift
+ORD-10225,2025-01-09,North America,Beauty,Mobile App,Credit Card,7,51.62,5.0,0.0,343.27,2.5, 59 ,4.1,FirstOrder;Express
+ORD-10226,2026-05-24,Latin America,Fashion,Web Desktop,Credit Card,7,112.5,10.0,0.0,708.75,1.5,missing,4.8,FirstOrder
+ORD-10227,2025-03-11,Europe,Sports,Marketplace,Credit Card,4,58.09,0.0,21.02,253.38,6.0, 24 ,,Express;Loyalty
+ORD-10228,2026-02-28,North America,Fashion,Web Desktop,Credit Card,5,96.47,5.0,0.0,458.23,6.4, 48 ,4.5,Express;Promo;Loyalty
+ORD-10229,2025-05-30,Latin America,Home & Kitchen,Mobile App,Credit Card,6,180.6,0.0,0.0,1083.6,3.1, 19 ,4.3,VIP;Promo
+ORD-10230,2025-02-07,MENA,Beauty,Web Desktop,Bank Transfer,5,70.24,0.0,0.0,351.2,3.9, 42 ,4.5,Promo
+ORD-10231,2025-08-15,Latin America,Electronics,Mobile App,Digital Wallet,7,362.35,0.0,0.0,2536.45,8.1, 66 ,4.2,Loyalty
+ORD-10232,2025-05-02,North America,Home & Kitchen,Social Commerce,,5,84.38,10.0,0.0,379.71,4.2, 31 ,4.4,VIP;Gift
+ORD-10233,2025-03-14,Europe,Beauty,Web Desktop,Credit Card,1,90.62,10.0,8.82,90.38,4.4, 18 ,,FirstOrder;Promo;Loyalty
+ORD-10234,2025-11-22,North America,Beauty,Web Desktop,Credit Card,3,49.84,15.0,12.84,139.93,5.1, 24 ,3.9,Loyalty;Bulk
+ORD-10235,2025-08-02,Europe,Home & Kitchen,Mobile App,Digital Wallet,5,66.34,20.0,0.0,265.36,6.9, 67 ,4.5,Express;Bulk
+ORD-10236,2025-09-11,North America,Beauty,Social Commerce,Credit Card,5,49.55,0.0,8.14,255.89,5.4, 24 ,5.0,Gift;Bulk;Express
+ORD-10237,2025-06-23,North America,Books,Mobile App,Credit Card,5,31.5,25.0,20.58,138.7,6.4, 32 ,3.9,Gift
+ORD-10238,2026-01-21,MENA,Sports,Web Desktop,Credit Card,6,82.81,15.0,0.0,422.33,2.8, 47 ,4.1,Express;Promo;Loyalty
+ORD-10239,2025-09-12,North America,Fashion,Mobile App,Digital Wallet,4,98.18,5.0,0.0,373.08,6.1, 53 ,4.2,FirstOrder;Express;Promo
+ORD-10240,2026-02-04,Europe,Home & Kitchen,Social Commerce,Credit Card,1,191.73,10.0,7.62,180.18,4.4, 54 ,5.0,Bulk;FirstOrder;Express
+ORD-10241,2025-04-24,Europe,Electronics,Web Desktop,Credit Card,3,406.83,0.0,0.0,1220.49,3.1, 53 ,4.5,VIP;FirstOrder
+ORD-10242,2025-01-27,Latin America,Home & Kitchen,Mobile App,Credit Card,4,198.73,0.0,0.0,794.92,5.5, 23 ,5.0,FirstOrder;Gift;VIP
+ORD-10243,2026-05-07,MENA,Home & Kitchen,Social Commerce,Credit Card,2,131.39,0.0,0.0,262.78,9.1, 61 ,3.1,Gift;Promo
+ORD-10244,2026-02-19,North America,Electronics,Mobile App,Bank Transfer,4,331.13,5.0,0.0,1258.29,4.9, 46 ,4.2,Gift
+ORD-10245,2025-02-16,North America,Electronics,Mobile App,Digital Wallet,7,699.36,0.0,0.0,4895.52,6.4, 49 ,4.7,Promo;Express;Gift
+ORD-10246,2025-08-20,Asia-Pacific,Home & Kitchen,Web Desktop,Cash on Delivery,2,176.19,25.0,0.0,264.28,34.2, 56 ,4.7,Promo
+ORD-10247,2025-06-19,Asia-Pacific,Fashion,Web Desktop,Credit Card,7,87.99,20.0,0.0,492.74,1.7, 18 ,4.6,Loyalty;Promo
+ORD-10248,2026-04-11,MENA,Sports,Mobile App,Not Specified,7,29.31,5.0,11.72,206.63,5.5, 20 ,5.0,Express;Bulk
+ORD-10249,2026-06-20,MENA,Fashion,Mobile App,Credit Card,1,36.1,15.0,13.43,44.11,2.7, 25 ,4.7,FirstOrder;Loyalty
+ORD-10250,2025-03-11,Europe,Fashion,Social Commerce,Credit Card,7,26.09,5.0,9.17,182.67,4.1, 57 ,4.6,Bulk;Gift
+ORD-10251,2025-08-03,Latin America,Books,Mobile App,Credit Card,6,27.21,0.0,18.28,181.54,8.1, 62 ,3.6,FirstOrder;Promo;Loyalty
+ORD-10252,2025-08-14,Latin America,Books,Mobile App,Digital Wallet,3,27.36,5.0,15.01,92.99,1.3, 28 ,4.5,Express
+ORD-10253,2025-04-08,Asia-Pacific,Fashion,Web Desktop,Cash on Delivery,5,98.59,0.0,0.0,492.95,5.2, 25 ,4.4,VIP;Gift;Bulk
+ORD-10254,2025-07-13,MENA,Fashion,Mobile App,,1,120.21,10.0,5.59,113.78,5.5, 57 ,5.0,Bulk;VIP;Express
+ORD-10255,2026-05-11,North America,Beauty,Web Desktop,Credit Card,4,21.04,15.0,21.61,93.15,5.1, 60 ,4.2,Promo;Loyalty
+ORD-10256,2026-05-04,MENA,Electronics,Mobile App,Digital Wallet,3,174.41,0.0,0.0,523.23,3.5, 48 ,5.0,Promo
+ORD-10257,2025-03-25,MENA,Fashion,Mobile App,Bank Transfer,3,52.22,0.0,18.74,175.4,4.9, 63 ,3.8,FirstOrder;Promo
+ORD-10258,2025-02-03,Europe,Sports,Mobile App,Credit Card,6,141.5,0.0,0.0,849.0,2.8,missing,4.8,Promo;FirstOrder;Bulk
+ORD-10259,2025-12-30,MENA,Fashion,Marketplace,Credit Card,3,94.22,0.0,0.0,282.66,7.3, 41 ,4.3,Gift;FirstOrder;Bulk
+ORD-10260,2025-09-21,North America,Sports,Social Commerce,Cash on Delivery,5,67.03,0.0,0.0,335.15,4.8, 23 ,4.7,Bulk
+ORD-10261,2025-07-27,Europe,Books,Mobile App,Credit Card,6,19.3,15.0,13.03,111.46,6.9, 38 ,3.9,Express;Loyalty;Gift
+ORD-10262,2026-06-05,North America,Sports,Marketplace,Credit Card,6,137.66,0.0,0.0,825.96,4.0, 61 ,3.3,Loyalty
+ORD-10263,2025-02-13,Europe,Fashion,Social Commerce,Credit Card,4,86.49,10.0,0.0,311.36,6.1, 56 ,4.0,Gift
+ORD-10264,2025-08-04,North America,Sports,Mobile App,Digital Wallet,6,169.31,0.0,0.0,1015.86,5.8, 37 ,4.7,Loyalty;Gift
+ORD-10265,2026-05-15,North America,Sports,Social Commerce,Digital Wallet,5,78.25,5.0,0.0,371.69,2.5, 64 ,5.0,FirstOrder
+ORD-10266,2025-05-21,Asia-Pacific,Home & Kitchen,Web Desktop,Credit Card,2,130.22,10.0,0.0,234.4,7.4, 37 ,3.8,Express;FirstOrder
+ORD-10267,2026-01-25,Asia-Pacific,Electronics,Mobile App,Credit Card,5,237.61,20.0,0.0,950.44,9.4, 20 ,4.3,Bulk;VIP;FirstOrder
+ORD-10268,2025-12-31,Asia-Pacific,Beauty,Web Desktop,Cash on Delivery,3,79.62,5.0,5.42,232.34,6.5, 60 ,3.4,Loyalty;Promo
+ORD-10269,2025-09-10,MENA,Fashion,  mobile app ,Cash on Delivery,7,119.83,0.0,0.0,838.81,2.1, 60 ,5.0,Loyalty;Express
+ORD-10270,2025-11-09,Europe,Home & Kitchen,Mobile App,Credit Card,6,167.55,10.0,0.0,904.77,3.0, 31 ,5.0,Loyalty;Promo;Gift
+ORD-10271,2025-01-26,North America,Home & Kitchen,Mobile App,Bank Transfer,5,196.73,0.0,0.0,983.65,1.0, 44 ,5.0,Bulk;Loyalty
+ORD-10272,2026-04-04,North America,Home & Kitchen,Web Desktop,Credit Card,5,220.93,0.0,0.0,1104.65,3.1, 60 ,5.0,Bulk;VIP
+ORD-10273,2026-06-30,Latin America,Fashion,Mobile App,Credit Card,1,134.96,0.0,11.25,146.21,, 23 ,3.1,Gift;Express;Promo
+ORD-10274,2025-10-22,Europe,Fashion,Social Commerce,Digital Wallet,6,143.49,0.0,0.0,860.94,6.4, 28 ,3.8,Bulk;Promo
+ORD-10275,2025-06-03,MENA,Home & Kitchen,Mobile App,Bank Transfer,2,96.24,10.0,23.21,196.44,2.8, 19 ,4.8,Express;Loyalty;VIP
+ORD-10276,2025-09-14,MENA,Electronics,Mobile App,Digital Wallet,6,274.61,10.0,0.0,1482.89,2.3, 64 ,5.0,Express;Gift;VIP
+ORD-10277,2025-08-26,Asia-Pacific,Beauty,Social Commerce,Digital Wallet,5,82.9,20.0,0.0,331.6,3.4, 24 ,3.9,Promo;VIP
+ORD-10278,2026-02-06,MENA,Electronics,Mobile App,Digital Wallet,7,342.25,0.0,0.0,2395.75,6.5, 33 ,4.2,Gift;FirstOrder
+ORD-10279,2025-11-11,MENA,Beauty,Social Commerce,Digital Wallet,1,16.13,10.0,12.58,27.1,5.4,missing,3.7,Loyalty;Gift
+ORD-10280,2026-06-11,Europe,Electronics,Web Desktop,Bank Transfer,5,337.21,10.0,0.0,1517.44,7.2, 61 ,3.9,VIP;Gift;Bulk
+ORD-10281,2025-11-04,North America,Fashion,Web Desktop,Credit Card,4,120.35,20.0,0.0,385.12,3.4, 48 ,3.6,VIP;Promo;Gift
+ORD-10282,2025-04-23,MENA,Books,Web Desktop,Bank Transfer,4,22.37,25.0,19.32,86.43,4.8, 19 ,4.7,Gift;VIP;Express
+ORD-10283,2025-11-04,MENA,Sports,Social Commerce,Credit Card,3,157.8,5.0,0.0,449.73,3.3, 65 ,3.5,FirstOrder;Gift
+ORD-10284,2025-10-24,Asia-Pacific,Sports,Marketplace,Cash on Delivery,5,134.99,5.0,0.0,641.2,4.2, 43 ,4.7,VIP;Promo
+ORD-10285,2025-06-01,MENA,Electronics,Web Desktop,Cash on Delivery,2,178.14,15.0,0.0,302.84,4.0, 18 ,3.7,Gift;Bulk
+ORD-10286,2025-11-21,Europe,Books,Social Commerce,Digital Wallet,1,33.36,0.0,22.76,56.12,4.0, 56 ,4.0,Gift
+ORD-10287,2025-12-26,MENA,Sports,Marketplace,Credit Card,1,120.36,10.0,17.2,125.52,5.6, 39 ,4.6,Gift
+ORD-10288,2025-12-09,Europe,Beauty,Social Commerce,Cash on Delivery,1,42.91,15.0,21.83,58.3,3.7, 32 ,4.7,VIP
+ORD-10289,2025-02-25,Asia-Pacific,Beauty,Web Desktop,Digital Wallet,1,23.56,20.0,11.27,30.12,4.3, 19 ,3.7,Gift
+ORD-10290,2025-11-19,MENA,Sports,Mobile App,Credit Card,3,199.68,0.0,0.0,599.04,2.9, 21 ,3.2,Gift;Loyalty
+ORD-10291,2025-01-18,MENA,Books,Mobile App,Credit Card,2,17.06,10.0,23.36,54.07,6.7, 64 ,4.1,Express
+ORD-10292,2025-06-13,Europe,Beauty,Mobile App,Bank Transfer,5,10.21,5.0,11.39,59.89,7.7, 36 ,,Bulk
+ORD-10293,2026-03-04,unknown,Sports,Mobile App,Bank Transfer,7,161.46,0.0,0.0,1130.22,8.1, 38 ,2.8,FirstOrder;Promo
+ORD-10294,2025-05-12,Europe,Fashion,Web Desktop,Credit Card,7,69.32,15.0,0.0,412.45,6.0, 45 ,5.0,VIP
+ORD-10295,2025-03-31,North America,Fashion,Mobile App,Cash on Delivery,3,126.3,5.0,0.0,359.96,4.5, 39 ,4.9,FirstOrder;Loyalty;Gift
+ORD-10296,2026-06-23,Europe,Fashion,Mobile App,Credit Card,7,81.25,10.0,0.0,511.88,37.6, 20 ,3.8,VIP;FirstOrder;Loyalty
+ORD-10297,2026-06-21,North America,Fashion,Mobile App,Bank Transfer,7,84.38,5.0,0.0,561.13,, 57 ,5.0,Bulk
+ORD-10298,2025-02-12,unknown,Fashion,Web Desktop,Credit Card,5,105.39,0.0,0.0,526.95,4.4, 26 ,3.6,Loyalty;VIP;Promo
+ORD-10299,2025-03-25,Asia-Pacific,Electronics,Mobile App,Cash on Delivery,1,440.45,15.0,0.0,374.38,2.3, 47 ,5.0,Promo;Gift
+ORD-10300,2026-06-02,Asia-Pacific,Electronics,Web Desktop,Credit Card,1,439.7,15.0,0.0,373.74,5.9, 47 ,5.0,Express
+ORD-10301,2025-02-11,North America,Home & Kitchen,Mobile App,Bank Transfer,5,204.65,0.0,0.0,1023.25,5.0, 26 ,5.0,Gift;Promo
+ORD-10302,2025-11-23,North America,Home & Kitchen,Marketplace,Digital Wallet,5,85.73,5.0,0.0,407.22,2.1, 47 ,4.1,Express;Gift;Bulk
+ORD-10303,2025-03-21,North America,Sports,Web Desktop,Credit Card,4,147.62,0.0,0.0,590.48,4.2, 27 ,4.2,FirstOrder;Express
+ORD-10304,2025-11-18,North America,Beauty,Mobile App,Digital Wallet,5,61.26,0.0,0.0,306.3,6.1, 53 ,3.3,VIP
+ORD-10305,2026-06-03,Asia-Pacific,Home & Kitchen,Mobile App,Bank Transfer,5,43.79,0.0,18.71,11840.47,6.6, 54 ,3.4,Gift;Express;FirstOrder
+ORD-10306,2025-07-29,North America,Books,Mobile App,Credit Card,3,41.26,15.0,11.64,116.85,5.0, 33 ,5.0,FirstOrder
+ORD-10307,2026-06-26,North America,Home & Kitchen,Web Desktop,Cash on Delivery,6,185.96,15.0,0.0,948.4,5.7, 51 ,4.3,Bulk;VIP
+ORD-10308,2026-01-27,MENA,Sports,Mobile App,Digital Wallet,6,196.7,5.0,0.0,1121.19,5.2, 45 ,4.1,Express
+ORD-10309,2025-11-26,Asia-Pacific,Electronics,Marketplace,Credit Card,3,341.54,0.0,0.0,1024.62,3.8, 32 ,4.4,Express;FirstOrder;Bulk
+ORD-10310,2025-07-20,Asia-Pacific,Fashion,Mobile App,Digital Wallet,6,46.59,0.0,0.0,279.54,39.2, 53 ,3.8,Bulk;Promo;Gift
+ORD-10311,2025-11-05,Latin America,Fashion,Web Desktop,Digital Wallet,5,192.27,0.0,0.0,961.35,4.8,missing,4.0,Bulk
+ORD-10312,2025-10-03,MENA,Books,Mobile App,Digital Wallet,3,15.81,20.0,19.78,57.72,, 49 ,4.9,Bulk
+ORD-10313,2025-03-23,MENA,Electronics,Mobile App,,2,277.39,0.0,0.0,554.78,5.0, 33 ,,Gift
+ORD-10314,2026-03-15,Latin America,Fashion,Marketplace,Credit Card,3,104.37,0.0,0.0,313.11,4.6, 55 ,4.1,Bulk;Gift
+ORD-10315,2026-04-26,Latin America,Books,  mobile app ,Digital Wallet,6,22.81,20.0,5.89,115.38,5.3,missing,4.1,Gift
+ORD-10316,2025-01-29,North America,Sports,Marketplace,Bank Transfer,2,140.57,20.0,0.0,224.91,4.6, 21 ,4.4,Loyalty
+ORD-10317,2025-09-08,Asia-Pacific,Electronics,Web Desktop,Credit Card,4,181.61,5.0,0.0,690.12,, 67 ,4.3,Bulk;VIP;Express
+ORD-10318,2025-10-27,MENA,Books,Web Desktop,,7,8.0,0.0,6.58,62.58,1.4, 50 ,4.7,VIP;Gift;Bulk
+ORD-10319,2026-03-23,Asia-Pacific,Electronics,Mobile App,Digital Wallet,1,321.49,0.0,0.0,321.49,8.8, 52 ,3.4,FirstOrder
+ORD-10320,2025-04-09,North America,Electronics,Web Desktop,Cash on Delivery,4,541.14,10.0,0.0,1948.1,5.9, 27 ,4.4,VIP;Gift;Loyalty
+ORD-10321,2025-08-17,Asia-Pacific,Electronics,Web Desktop,Credit Card,3,414.06,0.0,0.0,1242.18,5.4, 43 ,4.0,Loyalty;Express
+ORD-10322,2025-04-02,Asia-Pacific,Books,Mobile App,Bank Transfer,6,42.33,0.0,0.0,253.98,7.8, 37 ,3.7,Express;FirstOrder
+ORD-10323,2025-08-12,North America,Books,Marketplace,Digital Wallet,1,24.85,20.0,10.54,30.42,6.4, 26 ,3.6,Bulk
+ORD-10324,2025-01-10,North America,Beauty,Social Commerce,Digital Wallet,5,59.14,0.0,0.0,295.7,5.5, 41 ,4.2,Loyalty;VIP
+ORD-10325,2025-08-11,Europe,Sports,Social Commerce,Cash on Delivery,6,74.65,0.0,0.0,447.9,5.8,missing,4.5,Bulk;Loyalty;Gift
+ORD-10326,2025-11-25,Asia-Pacific,Beauty,Mobile App,Bank Transfer,1,22.89,0.0,10.35,33.24,, 24 ,2.7,FirstOrder;Express
+ORD-10327,2025-10-14,Latin America,Beauty,Web Desktop,Credit Card,3,28.33,0.0,20.72,105.71,5.1, 60 ,4.4,VIP
+ORD-10328,2025-12-07,Europe,Fashion,Web Desktop,Cash on Delivery,2,57.21,0.0,18.84,133.26,2.2, 25 ,5.0,Loyalty
+ORD-10329,2025-01-16,Latin America,Fashion,Mobile App,Digital Wallet,4,153.66,20.0,0.0,491.71,1.9, 45 ,4.9,VIP;Express;Gift
+ORD-10330,2025-11-10,Asia-Pacific,Beauty,Mobile App,Bank Transfer,1,26.73,20.0,19.15,40.53,7.1, 22 ,3.6,VIP;Gift;Express
+ORD-10331,2025-03-18,Europe,Fashion,Mobile App,Credit Card,5,54.17,25.0,0.0,203.14,4.3, 66 ,5.0,Bulk;Express;Gift
+ORD-10332,2025-07-29,Latin America,Home & Kitchen,Marketplace,Cash on Delivery,3,222.1,0.0,0.0,666.3,5.6, 31 ,4.8,Bulk
+ORD-10333,2025-05-08,North America,Beauty,Mobile App,Credit Card,3,N/A,25.0,11.71,102.52,4.5, 60 ,3.8,VIP;Bulk;Gift
+ORD-10334,2025-08-29,North America,Electronics,Mobile App,Credit Card,6,525.79,20.0,0.0,2523.79,5.4, 53 ,4.5,Loyalty;Gift;Bulk
+ORD-10335,2025-06-16,MENA,Fashion,Mobile App,Bank Transfer,7,8.0,0.0,9.0,65.0,3.1, 24 ,4.8,FirstOrder
+ORD-10336,2025-08-28,North America,Beauty,Mobile App,Credit Card,4,33.64,10.0,10.99,132.09,5.5, 33 ,3.0,VIP;Promo;FirstOrder
+ORD-10337,2026-04-09,Europe,Sports,Mobile App,Digital Wallet,6,145.52,10.0,0.0,785.81,1.0, 60 ,5.0,FirstOrder;Loyalty;Bulk
+ORD-10338,2025-06-12,Asia-Pacific,Fashion,Mobile App,Cash on Delivery,3,25.57,0.0,16.34,93.05,4.1, 45 ,3.6,FirstOrder
+ORD-10339,2025-07-04,North America,Fashion,Mobile App,Credit Card,5,91.22,15.0,0.0,387.68,2.2, 36 ,4.8,Bulk;Gift
+ORD-10340,2025-11-20,MENA,Home & Kitchen,Web Desktop,Not Specified,3,141.98,10.0,0.0,383.35,4.6, 62 ,3.5,Express;VIP;Bulk
+ORD-10341,2025-06-02,Asia-Pacific,Fashion,Marketplace,Credit Card,2,65.27,0.0,16.67,147.21,4.8, 50 ,4.7,Loyalty;Gift
+ORD-10342,2026-03-22,Latin America,Sports,Marketplace,Digital Wallet,7,106.18,10.0,0.0,668.93,4.3, 27 ,,Promo;VIP;Bulk
+ORD-10343,2025-07-06,Asia-Pacific,Fashion,Mobile App,Digital Wallet,3,109.56,5.0,0.0,312.25,4.9, 38 ,3.9,FirstOrder
+ORD-10344,2026-05-30,MENA,Sports,  mobile app ,,3,117.25,0.0,0.0,351.75,1.4, 33 ,4.4,Express;Bulk
+ORD-10345,2026-01-03,Asia-Pacific,Beauty,Social Commerce,Credit Card,3,76.55,5.0,19.54,237.71,2.7, 62 ,3.7,FirstOrder;Express
+ORD-10346,2025-04-22,North America,Fashion,Mobile App,Credit Card,6,112.18,0.0,0.0,673.08,4.2, 47 ,3.8,Gift
+ORD-10347,2026-05-28,MENA,Sports,Social Commerce,Cash on Delivery,5,196.68,5.0,0.0,934.23,5.3, 63 ,4.9,Bulk;Express
+ORD-10348,2026-02-07,Latin America,Books,Marketplace,Bank Transfer,2,22.88,0.0,10.89,56.65,5.0, 18 ,4.3,FirstOrder
+ORD-10349,2025-07-25,Latin America,Fashion,Mobile App,Cash on Delivery,1,90.78,0.0,18.37,109.15,1.5, 27 ,3.9,Promo;Express;Gift
+ORD-10350,2025-11-02,unknown,Home & Kitchen,Marketplace,Digital Wallet,5,76.52,0.0,0.0,382.6,6.9, 49 ,3.8,FirstOrder
+ORD-10351,2025-01-15,MENA,Books,Web Desktop,Cash on Delivery,1,35.37,0.0,21.0,56.37,4.4, 48 ,4.2,VIP
+ORD-10352,2025-12-22,MENA,Books,Mobile App,Credit Card,2,19.42,10.0,22.98,57.94,7.5, 24 ,4.2,Bulk;VIP
+ORD-10353,2026-02-25,Europe,Beauty,Mobile App,Cash on Delivery,6,68.45,20.0,0.0,328.56,5.8, 23 ,3.9,VIP;Loyalty;Express
+ORD-10354,2026-04-06,North America,Electronics,Social Commerce,Digital Wallet,6,369.05,0.0,0.0,2214.3,6.6, 65 ,4.2,FirstOrder;Loyalty
+ORD-10355,2025-03-10,North America,Fashion,Web Desktop,Digital Wallet,3,78.85,5.0,13.31,238.03,5.5, 37 ,4.1,Promo;FirstOrder
+ORD-10356,2025-02-22,Europe,Electronics,Mobile App,Credit Card,6,460.37,20.0,0.0,2209.78,3.7, 65 ,3.5,Promo
+ORD-10357,2025-05-20,North America,Fashion,Social Commerce,Credit Card,3,58.88,0.0,11.99,188.63,4.1, 54 ,3.8,VIP;Bulk
+ORD-10358,2026-06-28,North America,Fashion,  mobile app ,Digital Wallet,4,61.42,10.0,8.08,229.19,6.1, 36 ,4.9,Loyalty;Bulk
+ORD-10359,2025-04-13,North America,Electronics,Social Commerce,Digital Wallet,1,306.95,10.0,0.0,276.26,3.9, 42 ,4.7,FirstOrder;Promo;Express
+ORD-10360,2025-04-27,Europe,Beauty,Mobile App,Credit Card,6,42.96,10.0,0.0,231.98,1.1, 39 ,5.0,Gift
+ORD-10361,2026-03-24,MENA,Sports,Mobile App,Cash on Delivery,1,150.68,25.0,8.16,121.17,4.5, 61 ,,FirstOrder;Loyalty
+ORD-10362,2025-03-13,Europe,Home & Kitchen,Mobile App,Bank Transfer,7,116.2,0.0,0.0,813.4,5.0, 51 ,3.3,FirstOrder;Bulk;Promo
+ORD-10363,2025-06-06,North America,Books,Social Commerce,Digital Wallet,3,21.0,0.0,5.56,68.56,5.4, 57 ,4.1,Gift;FirstOrder
+ORD-10364,2026-05-16,Asia-Pacific,Home & Kitchen,Social Commerce,Credit Card,3,188.56,25.0,0.0,424.26,5.8, 45 ,4.4,VIP;Loyalty;Gift
+ORD-10365,2026-04-21,MENA,Home & Kitchen,Mobile App,Digital Wallet,4,180.71,10.0,0.0,650.56,8.1, 53 ,4.2,Express;VIP;FirstOrder
+ORD-10366,2025-10-26,MENA,Sports,Mobile App,Credit Card,5,111.53,5.0,0.0,529.77,1.9, 65 ,5.0,Loyalty;Bulk;Gift
+ORD-10367,2026-01-16,North America,Sports,Mobile App,Cash on Delivery,7,242.34,20.0,0.0,1357.1,7.7, 46 ,4.0,Gift;Bulk;Promo
+ORD-10368,2025-08-21,Asia-Pacific,Books,Mobile App,Credit Card,7,15.29,20.0,19.08,104.7,5.8, 62 ,4.5,Promo
+ORD-10369,2026-03-24,MENA,Home & Kitchen,Mobile App,Digital Wallet,5,235.48,20.0,0.0,941.92,4.5, 42 ,4.1,Express;Gift
+ORD-10370,2025-08-06,Europe,Electronics,Web Desktop,Digital Wallet,7,463.9,0.0,0.0,3247.3,2.1, 60 ,5.0,VIP;Express;Gift
+ORD-10371,2025-07-01,MENA,Fashion,Mobile App,Digital Wallet,2,119.61,5.0,18.41,245.67,4.7, 67 ,3.8,Promo
+ORD-10372,2026-01-10,North America,Sports,Mobile App,Digital Wallet,1,104.21,15.0,5.47,94.05,, 41 ,4.4,Bulk
+ORD-10373,2025-04-17,MENA,Books,Web Desktop,Credit Card,5,41.81,5.0,5.46,204.06,4.5, 52 ,4.2,Bulk
+ORD-10374,2025-03-12,Europe,Beauty,  mobile app ,Digital Wallet,7,32.99,10.0,11.38,219.22,3.7,missing,5.0,Loyalty;Express
+ORD-10375,2025-03-28,Europe,Beauty,Web Desktop,Credit Card,1,72.18,15.0,12.32,73.67,3.5, 63 ,4.5,Gift;Express;Loyalty
+ORD-10376,2026-06-08,Europe,Home & Kitchen,Social Commerce,Cash on Delivery,7,154.61,10.0,0.0,974.04,3.1, 26 ,5.0,Loyalty;FirstOrder
+ORD-10377,2025-05-20,Europe,Books,Marketplace,Digital Wallet,6,38.61,0.0,12.98,244.64,5.7, 55 ,3.8,VIP
+ORD-10378,2026-02-03,North America,Beauty,Social Commerce,Bank Transfer,6,44.02,10.0,0.0,237.71,5.6, 60 ,4.9,Gift;Loyalty
+ORD-10379,2025-09-05,Europe,Home & Kitchen,Mobile App,Credit Card,3,164.39,20.0,0.0,394.54,6.2, 34 ,,Express;VIP;FirstOrder
+ORD-10380,2025-10-02,Asia-Pacific,Electronics,Marketplace,Credit Card,6,276.4,5.0,0.0,1575.48,3.1, 38 ,5.0,Loyalty;Promo
+ORD-10381,2025-05-29,MENA,Electronics,Web Desktop,Digital Wallet,5,352.83,0.0,0.0,1764.15,6.9, 64 ,3.8,Promo;FirstOrder;Loyalty
+ORD-10382,2025-01-14,MENA,Sports,Social Commerce,Credit Card,6,106.88,10.0,0.0,577.15,9.0, 53 ,,VIP
+ORD-10383,2025-07-08,Europe,Books,Marketplace,Credit Card,7,20.56,0.0,8.21,152.13,4.7,missing,4.8,FirstOrder;Express;Bulk
+ORD-10384,2025-12-04,Asia-Pacific,Home & Kitchen,Marketplace,Bank Transfer,4,109.71,0.0,0.0,438.84,6.6, 32 ,4.7,Express
+ORD-10385,2025-12-18,North America,Beauty,Mobile App,Credit Card,7,27.8,5.0,8.56,193.43,2.1,missing,5.0,Bulk
+ORD-10386,2026-01-15,Asia-Pacific,Electronics,Mobile App,Digital Wallet,3,394.88,15.0,0.0,1006.94,8.8, 61 ,3.8,VIP;Loyalty
+ORD-10387,2025-06-25,Europe,Sports,Web Desktop,Credit Card,4,191.67,10.0,0.0,690.01,5.6, 23 ,4.9,Gift
+ORD-10388,2025-05-22,North America,Electronics,Social Commerce,Digital Wallet,7,927.93,15.0,0.0,5521.18,6.7, 45 ,2.4,Express;Bulk;Gift
+ORD-10389,2025-08-12,Europe,Sports,Mobile App,Credit Card,1,77.5,0.0,17.89,95.39,5.0, 65 ,4.1,VIP
+ORD-10390,2026-06-10,MENA,Electronics,Mobile App,Cash on Delivery,2,281.39,0.0,0.0,562.78,1.7, 43 ,4.4,Gift
+ORD-10391,2025-01-19,Latin America,Fashion,Mobile App,,1,96.25,20.0,20.67,97.67,5.4, 49 ,5.0,Promo
+ORD-10392,2026-03-31,Asia-Pacific,Home & Kitchen,Web Desktop,Digital Wallet,5,169.22,10.0,0.0,761.49,4.5, 42 ,4.3,FirstOrder;Gift;Express
+ORD-10393,2026-02-24,Asia-Pacific,Sports,Marketplace,Digital Wallet,2,54.89,20.0,9.86,97.68,6.2, 28 ,4.6,Loyalty;Bulk
+ORD-10394,2025-05-14,Latin America,Beauty,Mobile App,Bank Transfer,2,8.0,5.0,11.52,26.72,3.0, 19 ,4.8,Bulk;Gift;Loyalty
+ORD-10395,2026-05-20,MENA,Home & Kitchen,Social Commerce,Credit Card,1,154.87,0.0,15.38,170.25,1.0, 37 ,5.0,Bulk;VIP
+ORD-10396,2026-05-10,North America,Beauty,  mobile app ,,6,84.11,10.0,0.0,454.19,4.4, 49 ,5.0,Promo;Bulk;Loyalty
+ORD-10397,2026-03-07,North America,Fashion,Mobile App,Credit Card,3,134.31,0.0,0.0,402.93,3.9, 52 ,4.5,Promo;Gift;VIP
+ORD-10398,2026-05-14,Asia-Pacific,Home & Kitchen,  mobile app ,Credit Card,7,138.9,0.0,0.0,972.3,5.8, 36 ,4.5,Express;VIP;FirstOrder
+ORD-10399,2025-11-30,Europe,Electronics,Marketplace,Digital Wallet,7,668.29,5.0,0.0,4444.13,3.0, 36 ,4.7,VIP
+ORD-10400,2025-08-05,Asia-Pacific,Electronics,Marketplace,Credit Card,3,387.85,15.0,0.0,989.02,3.8, 47 ,4.3,Gift
+ORD-10401,2025-02-21,Europe,Electronics,Web Desktop,Credit Card,3,167.18,5.0,0.0,476.46,3.8, 57 ,4.9,VIP;Bulk;Promo
+ORD-10402,2025-08-08,North America,Books,Mobile App,Cash on Delivery,7,26.29,10.0,18.06,183.69,3.2, 56 ,5.0,VIP
+ORD-10403,2026-02-05,Europe,Electronics,Marketplace,Credit Card,3,604.41,5.0,0.0,1722.57,5.5, 46 ,4.8,Gift;Loyalty;Express
+ORD-10404,2026-01-09,North America,Sports,Web Desktop,Credit Card,5,126.05,20.0,0.0,504.2,4.0, 36 ,4.1,Promo
+ORD-10405,2025-12-28,North America,Fashion,Marketplace,Bank Transfer,6,64.89,25.0,0.0,292.0,3.6, 44 ,5.0,Express;FirstOrder;Gift
+ORD-10406,2026-01-07,Europe,Fashion,Mobile App,Cash on Delivery,7,86.58,5.0,0.0,575.76,3.3, 23 ,4.2,Bulk;VIP;Promo
+ORD-10407,2025-05-09,Latin America,Fashion,Web Desktop,Credit Card,6,96.46,5.0,0.0,549.82,4.0, 58 ,2.7,FirstOrder
+ORD-10408,2026-04-19,Latin America,Electronics,Marketplace,Digital Wallet,5,443.4,0.0,0.0,2217.0,, 45 ,,Bulk;FirstOrder
+ORD-10409,2026-04-17,Asia-Pacific,Electronics,Mobile App,,3,473.02,15.0,0.0,1206.2,4.1, 21 ,4.6,VIP;Express
+ORD-10410,2026-03-01,Asia-Pacific,Sports,Web Desktop,Bank Transfer,2,138.46,10.0,0.0,249.23,,missing,3.8,Promo;Bulk
+ORD-10411,2025-12-11,MENA,Beauty,Mobile App,Cash on Delivery,4,78.31,0.0,0.0,313.24,4.7, 42 ,4.5,Gift;Bulk
+ORD-10412,2025-04-05,MENA,Fashion,Mobile App,Digital Wallet,7,89.36,0.0,0.0,625.52,6.0, 29 ,4.9,VIP
+ORD-10413,2025-12-06,Europe,Home & Kitchen,Mobile App,Bank Transfer,4,130.44,0.0,0.0,521.76,4.5, 56 ,4.4,Express
+ORD-10414,2026-03-06,Asia-Pacific,Books,Web Desktop,Credit Card,3,32.21,5.0,11.73,103.53,5.3, 52 ,4.5,Promo
+ORD-10415,2026-06-16,Asia-Pacific,Electronics,  mobile app ,Credit Card,6,525.03,10.0,0.0,2835.16,5.7, 21 ,4.0,Express;FirstOrder;VIP
+ORD-10416,2025-01-17,Asia-Pacific,Fashion,Web Desktop,Credit Card,2,23.84,0.0,19.24,66.92,5.9, 61 ,2.8,Express
+ORD-10417,2026-04-07,Europe,Beauty,Mobile App,Credit Card,1,80.06,25.0,17.52,77.56,4.9, 30 ,4.5,Loyalty
+ORD-10418,2025-10-19,Europe,Fashion,Web Desktop,Digital Wallet,3,144.1,0.0,0.0,432.3,2.0, 55 ,4.4,Gift;Loyalty
+ORD-10419,2026-06-25,Asia-Pacific,Home & Kitchen,Mobile App,Digital Wallet,6,141.16,0.0,0.0,846.96,4.3, 53 ,4.6,FirstOrder;Bulk
+ORD-10420,2026-04-23,Latin America,Home & Kitchen,Web Desktop,Credit Card,6,176.45,15.0,0.0,899.89,3.3, 57 ,3.5,Express;Loyalty;Bulk
+ORD-10421,2025-03-17,Asia-Pacific,Fashion,Marketplace,Bank Transfer,1,58.96,10.0,21.76,74.82,5.8, 67 ,4.3,FirstOrder;Promo
+ORD-10422,2025-05-03,Europe,Beauty,Web Desktop,Credit Card,1,69.67,15.0,21.57,80.79,6.8, 44 ,4.3,VIP
+ORD-10423,2025-01-05,North America,Sports,Marketplace,Credit Card,5,77.22,20.0,0.0,308.88,3.8, 38 ,5.0,Promo;VIP;Gift
+ORD-10424,2025-12-15,MENA,Home & Kitchen,Social Commerce,Credit Card,6,150.5,25.0,0.0,677.25,5.8, 59 ,4.3,VIP
+ORD-10425,2026-03-08,North America,Home & Kitchen,Marketplace,Bank Transfer,7,174.2,10.0,0.0,1097.46,, 59 ,3.5,Gift;VIP
+ORD-10426,2026-06-19,Asia-Pacific,Fashion,Web Desktop,Cash on Delivery,3,57.31,10.0,9.03,163.77,4.1, 65 ,4.5,Loyalty;Bulk;Express
+ORD-10427,2025-06-27,Latin America,Fashion,Social Commerce,Credit Card,2,46.08,0.0,18.58,110.74,7.0, 46 ,2.8,Express;Gift
+ORD-10428,2025-05-13,MENA,Electronics,Web Desktop,Digital Wallet,2,356.99,5.0,0.0,678.28,3.7, 43 ,3.4,VIP;Express;Loyalty
+ORD-10429,2025-04-26,MENA,Fashion,Web Desktop,Not Specified,6,65.09,0.0,0.0,390.54,3.3, 64 ,4.8,Bulk;Gift;Express
+ORD-10430,2025-08-13,North America,Sports,Mobile App,Bank Transfer,5,103.59,0.0,0.0,517.95,2.9, 51 ,5.0,Express
+ORD-10431,2025-02-18,North America,Electronics,Social Commerce,Credit Card,3,221.27,10.0,0.0,597.43,, 45 ,4.2,Bulk;VIP;Gift
+ORD-10432,2025-06-10,Asia-Pacific,Sports,Mobile App,Digital Wallet,4,173.87,0.0,0.0,695.48,3.2, 24 ,5.0,Gift;VIP
+ORD-10433,2026-03-12,Asia-Pacific,Electronics,Marketplace,Digital Wallet,2,370.33,10.0,0.0,666.59,3.2, 52 ,5.0,VIP;Bulk
+ORD-10434,2025-11-15,Asia-Pacific,Electronics,Social Commerce,Credit Card,4,498.36,25.0,0.0,1495.08,6.4, 51 ,4.4,VIP;Express;Promo
+ORD-10435,2026-02-26,North America,Fashion,Social Commerce,Digital Wallet,4,27.89,5.0,19.97,125.95,5.1, 30 ,3.3,Promo
+ORD-10436,2025-07-26,North America,Books,Mobile App,Bank Transfer,2,20.88,10.0,8.73,46.31,, 54 ,4.1,Promo
+ORD-10437,2026-02-14,MENA,Fashion,Marketplace,Digital Wallet,2,140.61,0.0,0.0,281.22,, 67 ,4.8,VIP;Loyalty
+ORD-10438,2025-05-05,MENA,Fashion,Web Desktop,Digital Wallet,6,54.09,5.0,0.0,308.31,4.9, 57 ,3.5,Express;Loyalty;Promo
+ORD-10439,2025-09-07,Europe,Electronics,Web Desktop,Credit Card,4,470.07,0.0,0.0,1880.28,2.6, 63 ,4.0,VIP;FirstOrder;Gift
+ORD-10440,2026-05-19,Europe,Fashion,Social Commerce,Credit Card,1,157.89,0.0,23.93,181.82,4.9, 67 ,3.4,Loyalty;Express
+ORD-10441,2026-04-05,MENA,Fashion,Mobile App,Digital Wallet,5,N/A,0.0,0.0,423.5,4.8, 29 ,,Gift
+ORD-10442,2026-02-01,North America,Electronics,Web Desktop,Digital Wallet,4,689.62,5.0,0.0,2620.56,4.4, 63 ,4.5,Promo;Bulk;VIP
+ORD-10443,2026-04-29,Europe,Sports,Web Desktop,Cash on Delivery,6,74.87,15.0,0.0,381.84,4.8, 66 ,5.0,Gift;FirstOrder
+ORD-10444,2025-11-06,Europe,Electronics,Mobile App,Digital Wallet,2,332.68,10.0,0.0,598.82,5.6, 24 ,4.3,Promo;VIP;Loyalty
+ORD-10445,2025-06-11,North America,Fashion,Social Commerce,Credit Card,6,82.65,25.0,0.0,371.92,1.3, 43 ,4.8,VIP
+ORD-10446,2025-07-11,North America,Fashion,Mobile App,Cash on Delivery,7,65.82,20.0,0.0,368.59,2.6, 43 ,4.1,FirstOrder
+ORD-10447,2026-02-21,Europe,Sports,Mobile App,Credit Card,7,N/A,10.0,0.0,861.52,5.8, 35 ,5.0,Gift;VIP;Bulk
+ORD-10448,2026-05-06,North America,Books,Mobile App,Digital Wallet,2,8.0,15.0,12.74,26.34,, 47 ,4.6,VIP
+ORD-10449,2026-01-24,Europe,Books,Marketplace,Credit Card,4,15.18,10.0,13.07,67.72,6.0, 21 ,4.6,Loyalty
+ORD-10450,2025-01-12,unknown,Electronics,Mobile App,Credit Card,3,653.99,0.0,0.0,1961.97,7.5, 20 ,3.3,FirstOrder;Bulk
+ORD-10451,2025-11-03,MENA,Electronics,Web Desktop,Credit Card,7,439.99,15.0,0.0,2617.94,7.3, 39 ,3.2,VIP
+ORD-10452,2026-05-26,North America,Fashion,Mobile App,Bank Transfer,7,101.74,10.0,0.0,640.96,6.3, 62 ,4.3,Bulk
+ORD-10453,2025-01-20,North America,Home & Kitchen,Mobile App,Credit Card,7,240.33,20.0,0.0,1345.85,4.7,missing,4.5,Express;Gift
+ORD-10454,2025-12-13,Latin America,Sports,Social Commerce,Credit Card,7,32.26,0.0,23.93,249.75,6.6, 67 ,4.8,VIP;FirstOrder;Loyalty
+ORD-10455,2025-05-17,North America,Fashion,Web Desktop,Digital Wallet,4,8.0,20.0,21.63,47.23,3.4, 47 ,4.2,Bulk
+ORD-10456,2025-10-21,Latin America,Fashion,Web Desktop,Credit Card,1,146.6,0.0,8.92,155.52,4.9, 32 ,4.2,Express;Promo;Bulk
+ORD-10457,2025-03-15,Europe,Fashion,Marketplace,Digital Wallet,1,36.65,0.0,19.96,56.61,4.1, 33 ,4.2,Bulk
+ORD-10458,2025-11-12,MENA,Home & Kitchen,Social Commerce,Bank Transfer,2,144.03,10.0,0.0,259.25,3.7, 26 ,5.0,FirstOrder;Promo;Gift
+ORD-10459,2025-04-19,Asia-Pacific,Books,Mobile App,Digital Wallet,3,8.31,0.0,21.77,46.7,3.2, 64 ,4.2,Promo;VIP
+ORD-10460,2026-06-14,Europe,Sports,Web Desktop,Digital Wallet,4,8.0,5.0,10.1,40.5,5.3, 65 ,4.7,Express;VIP;Loyalty
+ORD-10461,2025-10-06,MENA,Books,Web Desktop,Credit Card,6,26.85,5.0,14.21,167.26,1.8, 50 ,4.9,Express;VIP;Gift
+ORD-10462,2026-06-04,North America,Beauty,Web Desktop,Credit Card,2,64.81,0.0,7.82,137.44,1.0, 38 ,5.0,VIP
+ORD-10463,2025-02-25,Latin America,Sports,Marketplace,Credit Card,4,77.73,15.0,0.0,10320.09,6.3, 41 ,4.9,Gift;VIP
+ORD-10464,2026-03-19,North America,Sports,Marketplace,Credit Card,4,8.0,15.0,23.22,50.42,5.2, 32 ,4.6,Gift;Bulk
+ORD-10465,2025-10-30,Latin America,Sports,Web Desktop,Credit Card,2,134.17,0.0,0.0,268.34,6.0, 61 ,5.0,Promo
+ORD-10466,2025-07-15,Europe,Fashion,Mobile App,Digital Wallet,2,150.6,0.0,0.0,301.2,4.3, 23 ,4.7,Loyalty
+ORD-10467,2025-04-25,Asia-Pacific,Beauty,Web Desktop,Cash on Delivery,7,16.39,15.0,6.8,104.32,, 22 ,3.2,Express;Bulk
+ORD-10468,2026-02-16,MENA,Home & Kitchen,Web Desktop,Digital Wallet,4,184.29,5.0,0.0,700.3,3.6, 63 ,4.8,FirstOrder
+ORD-10469,2025-10-12,MENA,Home & Kitchen,Mobile App,Digital Wallet,5,155.04,10.0,0.0,697.68,3.6,missing,4.5,Gift;VIP
+ORD-10470,2025-05-01,Asia-Pacific,Electronics,Web Desktop,Credit Card,3,82.18,20.0,22.21,9193.32,2.5, 23 ,4.3,Promo;FirstOrder
+ORD-10471,2025-05-27,North America,Beauty,Social Commerce,Bank Transfer,1,76.64,15.0,19.38,84.52,7.7, 20 ,3.7,FirstOrder;Express;VIP
+ORD-10472,2025-04-12,MENA,Electronics,Web Desktop,Credit Card,2,448.46,10.0,0.0,807.23,2.8, 51 ,4.2,Bulk
+ORD-10473,2025-06-08,North America,Beauty,Web Desktop,Credit Card,6,51.32,15.0,0.0,261.73,7.3, 48 ,4.2,Loyalty;Promo;Gift
+ORD-10474,2026-01-18,North America,Home & Kitchen,Mobile App,Credit Card,7,215.09,0.0,0.0,1505.63,2.3, 27 ,5.0,Bulk;FirstOrder;Loyalty
+ORD-10475,2025-12-16,Europe,Beauty,Social Commerce,Digital Wallet,4,55.17,15.0,23.53,211.11,2.9, 62 ,5.0,Express
+ORD-10476,2026-01-22,Europe,Electronics,Mobile App,Digital Wallet,5,645.88,0.0,0.0,3229.4,6.7, 32 ,4.4,Loyalty;VIP
+ORD-10477,2026-02-24,Latin America,Home & Kitchen,Mobile App,Credit Card,3,295.77,5.0,0.0,842.94,5.5, 38 ,4.6,Gift;Loyalty;Bulk
+ORD-10478,2026-03-10,North America,Books,Social Commerce,Digital Wallet,7,30.33,10.0,16.86,207.94,5.2, 54 ,,VIP;Promo;FirstOrder
+ORD-10479,2026-04-01,North America,Home & Kitchen,Social Commerce,,4,165.28,0.0,0.0,661.12,2.9,missing,4.5,VIP
+ORD-10480,2026-03-18,Asia-Pacific,Fashion,Mobile App,Cash on Delivery,5,64.42,15.0,0.0,273.79,6.2, 57 ,2.9,Gift;Promo
+ORD-10481,2025-09-09,Europe,Electronics,Social Commerce,Credit Card,4,693.83,10.0,0.0,2497.79,3.0, 24 ,5.0,Bulk;Gift
+ORD-10482,2025-01-23,North America,Electronics,Web Desktop,Digital Wallet,4,196.88,20.0,0.0,630.02,5.0, 31 ,4.3,Promo;Gift;Bulk
+ORD-10483,2025-04-20,North America,Books,Mobile App,Cash on Delivery,7,21.75,0.0,20.42,172.67,3.2, 56 ,4.8,FirstOrder
+ORD-10484,2026-05-12,Latin America,Fashion,Mobile App,Credit Card,4,82.79,10.0,0.0,298.04,7.3, 30 ,3.8,VIP;FirstOrder
+ORD-10485,2025-07-10,North America,Books,Mobile App,Cash on Delivery,5,25.81,0.0,7.74,136.79,5.2, 46 ,4.5,FirstOrder
+ORD-10486,2025-01-07,Europe,Home & Kitchen,Web Desktop,Cash on Delivery,3,97.2,0.0,0.0,291.6,6.9, 32 ,2.7,Promo;Loyalty;Express
+ORD-10487,2026-06-17,Asia-Pacific,Fashion,Mobile App,Credit Card,2,115.7,5.0,9.35,229.18,4.2, 47 ,4.7,Bulk;Loyalty;FirstOrder
+ORD-10488,2025-11-13,Latin America,Beauty,Mobile App,Credit Card,2,48.17,20.0,14.8,91.87,3.2, 44 ,5.0,FirstOrder;Loyalty
+ORD-10489,2026-02-22,Latin America,Beauty,Web Desktop,Credit Card,3,8.0,5.0,13.71,36.51,, 28 ,5.0,Promo;Bulk;Express
+ORD-10490,2025-01-01,North America,Fashion,Mobile App,Credit Card,5,125.61,10.0,0.0,565.24,5.0, 46 ,4.0,VIP;Loyalty;Express
+ORD-10491,2026-05-31,North America,Sports,Social Commerce,Digital Wallet,1,206.53,25.0,12.71,167.61,6.6, 48 ,4.8,Express
+ORD-10492,2025-09-22,Asia-Pacific,Electronics,Social Commerce,Credit Card,7,319.51,0.0,0.0,2236.57,5.5, 54 ,4.4,FirstOrder
+ORD-10493,2026-03-10,Asia-Pacific,Home & Kitchen,Social Commerce,Credit Card,3,221.47,15.0,0.0,564.75,3.2, 65 ,4.9,FirstOrder
+ORD-10494,2025-06-07,North America,Fashion,Mobile App,Cash on Delivery,7,66.33,15.0,0.0,394.66,3.7,missing,5.0,Loyalty
+ORD-10495,2026-01-08,North America,Fashion,Mobile App,Digital Wallet,6,50.21,10.0,0.0,271.13,3.7, 41 ,4.8,Bulk;FirstOrder;Gift
+ORD-10496,2026-01-19,North America,Home & Kitchen,Web Desktop,Credit Card,1,84.68,5.0,5.53,85.98,4.5, 49 ,4.0,VIP
+ORD-10497,2025-10-25,MENA,Sports,Mobile App,Digital Wallet,3,201.86,15.0,0.0,514.74,5.7, 26 ,3.7,Express;Bulk
+ORD-10498,2025-05-26,Europe,Electronics,Web Desktop,Credit Card,1,666.17,25.0,0.0,499.63,4.8, 27 ,5.0,Promo
+ORD-10499,2026-05-03,Asia-Pacific,Beauty,Web Desktop,Credit Card,6,70.3,5.0,0.0,400.71,5.8, 41 ,,FirstOrder;VIP;Bulk
+ORD-10500,2025-09-18,Europe,Electronics,Web Desktop,Digital Wallet,3,237.89,5.0,0.0,677.99,5.3, 30 ,4.0,Express;FirstOrder;Bulk
+ORD-10501,2026-01-20,Europe,Sports,Mobile App,Digital Wallet,3,159.98,10.0,0.0,431.95,2.7, 67 ,4.3,Bulk
+ORD-10502,2025-09-01,Europe,Fashion,Mobile App,Not Specified,6,46.99,5.0,0.0,267.84,4.7, 19 ,5.0,Loyalty
+ORD-10503,2025-04-06,Europe,Sports,Mobile App,Digital Wallet,5,151.27,0.0,0.0,756.35,2.7, 37 ,4.6,Gift;Loyalty
+ORD-10504,2025-06-03,Europe,Home & Kitchen,Mobile App,Cash on Delivery,1,107.27,20.0,21.4,107.22,4.7, 19 ,4.5,FirstOrder;Express
+ORD-10505,2026-03-20,Europe,Home & Kitchen,Social Commerce,Digital Wallet,1,105.83,10.0,6.9,102.15,5.3, 29 ,3.1,Loyalty;Bulk;Gift
+ORD-10506,2025-08-19,Latin America,Sports,Mobile App,Bank Transfer,1,93.86,5.0,14.21,103.38,3.1, 38 ,4.3,Bulk;VIP
+ORD-10507,2025-03-27,Latin America,Beauty,Mobile App,Credit Card,1,9.39,5.0,10.47,19.39,2.1, 34 ,4.8,Promo;Gift;Express
+ORD-10508,2026-04-18,Europe,Sports,Mobile App,Digital Wallet,4,32.22,10.0,9.94,125.93,4.9, 38 ,4.3,Bulk
+ORD-10509,2025-09-29,MENA,Electronics,Mobile App,Credit Card,3,392.98,0.0,0.0,1178.94,4.3, 20 ,4.4,Promo;FirstOrder;Bulk
+ORD-10510,2025-01-01,Asia-Pacific,Electronics,Mobile App,Credit Card,3,226.57,10.0,0.0,611.74,6.6, 28 ,4.4,Gift
+ORD-10511,2025-07-01,North America,Electronics,Web Desktop,Digital Wallet,7,567.99,0.0,0.0,3975.93,3.3, 54 ,4.8,FirstOrder;Express
+ORD-10512,2026-03-29,MENA,Home & Kitchen,Web Desktop,Bank Transfer,4,210.48,5.0,0.0,799.82,7.4, 67 ,4.7,FirstOrder
+ORD-10513,2025-04-10,Asia-Pacific,Electronics,Mobile App,Credit Card,5,139.24,15.0,0.0,591.77,5.7, 64 ,3.9,VIP;Gift;FirstOrder
+ORD-10514,2026-01-28,MENA,Beauty,Social Commerce,Credit Card,2,21.83,0.0,9.43,53.09,1.8, 63 ,4.8,VIP;Bulk
+ORD-10515,2026-05-23,MENA,Home & Kitchen,Web Desktop,Cash on Delivery,2,129.8,10.0,0.0,233.64,3.3, 51 ,4.3,Promo;VIP;Gift
+ORD-10516,2025-03-09,MENA,Fashion,Mobile App,Credit Card,2,153.05,10.0,0.0,275.49,4.6, 50 ,5.0,Gift;Bulk;FirstOrder
+ORD-10517,2026-06-22,Europe,Electronics,  mobile app ,Credit Card,3,277.82,10.0,0.0,750.11,4.3, 60 ,5.0,Bulk;VIP
+ORD-10518,2025-05-23,North America,Home & Kitchen,Marketplace,Credit Card,6,169.63,0.0,0.0,1017.78,2.9, 27 ,3.9,Bulk;FirstOrder
+ORD-10519,2025-08-30,MENA,Fashion,Web Desktop,Credit Card,1,26.94,15.0,15.15,38.05,1.3, 21 ,4.2,FirstOrder;Bulk
+ORD-10520,2025-03-08,Europe,Home & Kitchen,Mobile App,Credit Card,1,84.94,0.0,10.1,95.04,4.0, 36 ,5.0,Loyalty;Express;FirstOrder
+ORD-10521,2026-06-13,Asia-Pacific,Electronics,Social Commerce,Credit Card,5,504.91,0.0,0.0,2524.55,4.1, 27 ,5.0,Loyalty;Promo
+ORD-10522,2025-12-08,North America,Sports,Web Desktop,Credit Card,1,107.16,0.0,17.82,124.98,5.5, 47 ,4.5,VIP;Promo
+ORD-10523,2026-03-05,unknown,Beauty,Mobile App,Credit Card,7,65.63,10.0,0.0,413.47,4.8, 45 ,3.5,Express
+ORD-10524,2025-12-16,North America,Electronics,Web Desktop,Digital Wallet,1,439.15,10.0,0.0,395.24,2.6, 19 ,4.4,Gift;Bulk
+ORD-10525,2026-03-21,North America,Electronics,Web Desktop,Digital Wallet,5,414.04,10.0,0.0,1863.18,5.9, 45 ,3.7,Promo;VIP
+ORD-10526,2025-12-01,MENA,Sports,Social Commerce,Credit Card,3,117.23,20.0,0.0,281.35,3.4, 32 ,4.4,FirstOrder;VIP
+ORD-10527,2025-10-29,MENA,Fashion,Web Desktop,Cash on Delivery,6,132.25,5.0,0.0,753.82,6.2, 24 ,4.0,Express
+ORD-10528,2025-12-20,Europe,Electronics,Marketplace,Bank Transfer,7,404.2,0.0,0.0,2829.4,3.7, 29 ,3.6,FirstOrder
+ORD-10529,2025-11-28,North America,Electronics,Web Desktop,Cash on Delivery,3,570.71,0.0,0.0,1712.13,3.5, 31 ,4.2,Promo;Express;Gift
+ORD-10530,2025-05-10,Europe,Beauty,Social Commerce,Credit Card,5,48.6,0.0,20.2,263.2,4.5, 20 ,4.1,Bulk
+ORD-10531,2025-10-09,Asia-Pacific,Sports,Social Commerce,Credit Card,6,123.28,10.0,0.0,665.71,5.9, 38 ,2.9,Promo;Bulk
+ORD-10532,2025-04-03,North America,Fashion,Marketplace,Digital Wallet,4,46.48,15.0,21.38,179.41,5.0, 40 ,5.0,VIP
+ORD-10533,2025-09-16,North America,Electronics,Social Commerce,Digital Wallet,4,37.15,5.0,22.77,163.94,2.2, 30 ,5.0,Express;VIP;Bulk
+ORD-10534,2026-01-14,Europe,Beauty,Marketplace,Digital Wallet,3,44.98,0.0,16.86,151.8,6.2, 61 ,3.6,Promo;Express
+ORD-10535,2026-03-02,North America,Home & Kitchen,Mobile App,Credit Card,5,143.88,5.0,0.0,683.43,3.3, 34 ,,Bulk;VIP;Loyalty
+ORD-10536,2025-08-07,N/A,Home & Kitchen,Mobile App,Bank Transfer,7,109.26,10.0,0.0,688.34,1.9, 37 ,4.6,VIP
+ORD-10537,2025-08-16,Europe,Books,Web Desktop,Digital Wallet,2,34.08,0.0,11.12,79.28,1.5, 26 ,4.5,Gift;Promo
+ORD-10538,2025-05-24,Europe,Books,Social Commerce,Digital Wallet,2,17.96,5.0,6.75,40.87,6.8, 57 ,4.3,VIP;FirstOrder
+ORD-10539,2025-03-06,Europe,Electronics,Mobile App,Credit Card,5,162.18,0.0,0.0,810.9,7.2, 44 ,3.3,VIP;Express;Gift
+ORD-10540,2025-02-06,MENA,Fashion,Social Commerce,Credit Card,3,31.99,15.0,19.02,100.59,3.5, 52 ,5.0,Loyalty;Promo;VIP
+ORD-10541,2025-09-26,MENA,Home & Kitchen,Mobile App,Digital Wallet,2,176.79,5.0,0.0,335.9,4.0, 20 ,4.9,Promo
+ORD-10542,2025-12-05,North America,Beauty,Web Desktop,Credit Card,1,35.82,5.0,5.16,39.19,4.4, 46 ,4.4,Gift
+ORD-10543,2026-06-01,MENA,Home & Kitchen,Mobile App,Credit Card,3,137.65,5.0,0.0,392.3,2.3, 30 ,5.0,VIP;FirstOrder;Express
+ORD-10544,2026-04-13,Asia-Pacific,Home & Kitchen,Web Desktop,Credit Card,4,52.27,0.0,19.72,228.8,, 39 ,4.9,Loyalty;Promo;Gift
+ORD-10545,2025-04-22,North America,Sports,Marketplace,Credit Card,2,73.98,15.0,19.1,144.87,5.5, 54 ,4.0,Express
+ORD-10546,2025-02-04,North America,Beauty,Mobile App,Cash on Delivery,6,53.26,0.0,0.0,319.56,3.7, 33 ,4.4,Express
+ORD-10547,2025-06-24,North America,Sports,Web Desktop,,4,170.9,0.0,0.0,683.6,4.9, 22 ,5.0,Bulk;Gift
+ORD-10548,2025-05-06,North America,Fashion,Marketplace,Credit Card,3,45.39,0.0,21.9,158.07,3.8, 57 ,4.1,FirstOrder;Loyalty
+ORD-10549,2025-12-29,North America,Electronics,Web Desktop,Credit Card,2,146.71,0.0,0.0,293.42,6.3, 45 ,3.4,Express;FirstOrder;Promo
+ORD-10550,2025-11-29,Europe,Home & Kitchen,Mobile App,,3,135.07,10.0,0.0,364.69,2.9, 32 ,5.0,Express
+ORD-10551,2025-06-22,Europe,Books,Mobile App,Credit Card,5,28.98,0.0,13.48,158.38,3.7, 59 ,5.0,Bulk;Express;FirstOrder
+ORD-10552,2025-01-06,North America,Electronics,Marketplace,Credit Card,5,328.66,10.0,0.0,1478.97,7.1, 19 ,3.5,VIP
+ORD-10553,2026-04-02,Asia-Pacific,Beauty,Mobile App,Credit Card,5,80.17,10.0,0.0,360.77,4.8, 29 ,5.0,VIP
+ORD-10554,2026-06-09,Europe,Beauty,Mobile App,Credit Card,3,15.52,0.0,11.26,57.82,8.8, 49 ,3.4,Express;Loyalty
+ORD-10555,2025-10-08,MENA,Fashion,Social Commerce,Credit Card,2,53.47,0.0,5.1,112.04,5.8, 61 ,4.8,Gift;Bulk
+ORD-10556,2025-05-04,Europe,Home & Kitchen,Marketplace,Cash on Delivery,7,135.35,5.0,0.0,900.08,6.6, 67 ,4.3,VIP;Loyalty
+ORD-10557,2025-06-21,Europe,Beauty,Mobile App,Credit Card,6,33.98,0.0,13.01,216.89,5.7, 18 ,3.7,VIP
+ORD-10558,2026-02-13,North America,Books,Mobile App,Credit Card,7,31.07,0.0,21.37,238.86,, 54 ,4.6,VIP;Bulk;Promo
+ORD-10559,2026-05-19,Europe,Sports,  mobile app ,Digital Wallet,5,116.24,10.0,0.0,523.08,6.2, 45 ,2.6,Express
+ORD-10560,2025-10-28,Europe,Electronics,Social Commerce,Digital Wallet,6,360.65,0.0,0.0,2163.9,2.7, 40 ,5.0,FirstOrder;VIP
+ORD-10561,2025-09-15,Europe,Fashion,Mobile App,Digital Wallet,7,166.57,10.0,0.0,1049.39,1.6, 47 ,5.0,FirstOrder;Loyalty
+ORD-10562,2025-10-16,MENA,Books,Mobile App,Credit Card,3,15.13,5.0,18.65,61.77,5.2, 61 ,4.9,FirstOrder;Express;Promo
+ORD-10563,2025-07-19,North America,Electronics,Mobile App,Credit Card,7,358.19,15.0,0.0,2131.23,6.3, 18 ,3.6,FirstOrder;VIP;Gift
+ORD-10564,2025-04-01,MENA,Home & Kitchen,Mobile App,Credit Card,5,164.51,20.0,0.0,658.04,6.7, 61 ,3.9,VIP
+ORD-10565,2025-08-23,North America,Fashion,Marketplace,Digital Wallet,7,55.83,10.0,0.0,351.73,5.2, 46 ,3.5,VIP;Loyalty;Bulk
+ORD-10566,2025-08-27,Europe,Books,Social Commerce,Digital Wallet,7,28.66,5.0,15.41,206.0,4.4, 43 ,,Express;Bulk
+ORD-10567,2026-03-13,North America,Electronics,  mobile app ,Credit Card,7,559.29,10.0,0.0,3523.53,4.3, 48 ,4.9,VIP
+ORD-10568,2025-09-19,Europe,Sports,Web Desktop,Bank Transfer,7,126.79,15.0,0.0,754.4,5.5, 36 ,4.5,Gift;Promo;Loyalty
+ORD-10569,2025-07-17,North America,Fashion,  mobile app ,Bank Transfer,7,108.17,5.0,0.0,719.33,6.3,missing,4.9,VIP
+ORD-10570,2026-02-10,MENA,Sports,Web Desktop,Credit Card,5,97.21,5.0,0.0,461.75,4.5, 27 ,5.0,FirstOrder;Gift
+ORD-10571,2025-02-15,North America,Electronics,Web Desktop,Credit Card,7,358.48,0.0,0.0,2509.36,5.6, 61 ,4.3,Loyalty;Gift;Promo
+ORD-10572,2026-04-14,MENA,Beauty,Mobile App,Bank Transfer,7,95.55,5.0,0.0,635.41,6.6, 54 ,2.5,Express;FirstOrder
+ORD-10573,2025-09-09,Europe,Electronics,Mobile App,Credit Card,7,490.94,5.0,0.0,3264.75,6.7, 18 ,4.9,FirstOrder;Gift
+ORD-10574,2025-07-12,North America,Books,Mobile App,Cash on Delivery,4,38.65,0.0,13.33,167.93,6.6, 26 ,4.2,Loyalty;FirstOrder;Bulk
+ORD-10575,2025-01-22,North America,Electronics,Web Desktop,Credit Card,3,288.28,0.0,0.0,864.84,6.0, 60 ,5.0,Gift;Express;Bulk
+ORD-10576,2026-01-31,Europe,Sports,Social Commerce,Credit Card,2,105.16,0.0,11.47,221.79,7.6, 30 ,5.0,Promo
+ORD-10577,2025-07-05,MENA,Home & Kitchen,Web Desktop,Digital Wallet,1,205.2,0.0,9.15,214.35,, 61 ,5.0,Bulk
+ORD-10578,2026-05-18,Europe,Home & Kitchen,Web Desktop,Credit Card,5,140.9,0.0,0.0,704.5,7.5, 48 ,4.0,Loyalty
+ORD-10579,2025-04-18,Europe,Books,Social Commerce,Credit Card,7,12.17,0.0,23.27,108.46,4.6, 52 ,4.2,Bulk;Gift
+ORD-10580,2026-04-03,Asia-Pacific,Home & Kitchen,Web Desktop,Credit Card,5,81.44,25.0,0.0,305.4,1.7, 49 ,4.3,Promo;FirstOrder;Gift
+ORD-10581,2025-12-02,North America,Fashion,Marketplace,,3,79.98,0.0,13.62,253.56,4.7, 41 ,4.0,Express
+ORD-10582,2025-06-28,Latin America,Fashion,Web Desktop,Digital Wallet,2,137.3,5.0,0.0,260.87,5.1, 67 ,4.3,Bulk;VIP
+ORD-10583,2025-01-04,North America,Electronics,Web Desktop,Digital Wallet,7,502.68,25.0,0.0,2639.07,, 67 ,4.2,Gift
+ORD-10584,2026-02-02,MENA,Sports,Mobile App,Credit Card,1,78.17,5.0,6.76,81.02,4.6, 22 ,4.2,Loyalty
+ORD-10384,2025-12-04,Asia-Pacific,Home & Kitchen,Marketplace,Bank Transfer,4,109.71,0.0,0.0,438.84,6.6, 32 ,4.7,Express
+ORD-10582,2025-06-28,Latin America,Fashion,Web Desktop,Digital Wallet,2,137.3,5.0,0.0,260.87,5.1, 67 ,4.3,Bulk;VIP
+ORD-10010,2025-12-02,Latin America,Home & Kitchen,Mobile App,Not Specified,4,88.9,15.0,0.0,302.26,6.6, 58 ,3.8,FirstOrder;VIP
+ORD-10331,2025-03-18,Europe,Fashion,Mobile App,Credit Card,5,54.17,25.0,0.0,203.14,4.3, 66 ,5.0,Bulk;Express;Gift
+ORD-10525,2026-03-21,North America,Electronics,Web Desktop,Digital Wallet,5,414.04,10.0,0.0,1863.18,5.9, 45 ,3.7,Promo;VIP
+ORD-10217,2026-01-26,Asia-Pacific,Beauty,Web Desktop,Bank Transfer,7,46.09,10.0,0.0,290.37,5.7, 21 ,3.4,Loyalty
+ORD-10030,2025-02-08,Europe,Electronics,Mobile App,Credit Card,7,433.06,5.0,0.0,2879.85,5.8, 57 ,5.0,Gift;Loyalty
+ORD-10409,2026-04-17,Asia-Pacific,Electronics,Mobile App,,3,473.02,15.0,0.0,1206.2,4.1, 21 ,4.6,VIP;Express
+ORD-10570,2026-02-10,MENA,Sports,Web Desktop,Credit Card,5,97.21,5.0,0.0,461.75,4.5, 27 ,5.0,FirstOrder;Gift
+ORD-10100,2025-11-24,Asia-Pacific,Sports,Web Desktop,Digital Wallet,5,114.65,0.0,0.0,573.25,1.8, 67 ,,Express;Bulk;FirstOrder
+ORD-10111,2025-09-17,MENA,Fashion,Mobile App,Cash on Delivery,3,98.88,0.0,0.0,296.64,5.0, 24 ,2.9,Loyalty
+ORD-10293,2026-03-04,unknown,Sports,Mobile App,Bank Transfer,7,161.46,0.0,0.0,1130.22,8.1, 38 ,2.8,FirstOrder;Promo
+ORD-10172,2025-11-14,Latin America,Beauty,Web Desktop,Credit Card,3,77.78,0.0,23.04,256.38,3.0, 60 ,5.0,Bulk;FirstOrder
+ORD-10280,2026-06-11,Europe,Electronics,Web Desktop,Bank Transfer,5,337.21,10.0,0.0,1517.44,7.2, 61 ,3.9,VIP;Gift;Bulk
+ORD-10574,2025-07-12,North America,Books,Mobile App,Cash on Delivery,4,38.65,0.0,13.33,167.93,6.6, 26 ,4.2,Loyalty;FirstOrder;Bulk
