@@ -115,6 +115,12 @@ def handle_missing_values(
     if strategy not in valid_strategies:
         raise ValueError(f"Unsupported strategy '{strategy}'. Choose from {sorted(valid_strategies)}.")
 
+    if strategy == "drop_columns":
+        if not 0 <= col_threshold_pct <= 100:
+            raise ValueError(
+                "Missing value threshold must be between 0 and 100."
+            )
+
     cleaned = df.copy()
     target_cols = [c for c in (columns if columns else cleaned.columns.tolist()) if c in cleaned.columns]
     if not target_cols:
