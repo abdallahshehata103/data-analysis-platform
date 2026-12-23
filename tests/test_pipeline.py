@@ -287,13 +287,13 @@ def run_edge_case_and_error_handling_tests() -> dict:
         print("  [PASS] Rejects empty file safely")
 
     # 3. Invalid auto-detection sample limits
-    for sample_limit in (0, -1):
+    for sample_limit in (0, -1, 1.5, True):
         try:
             detect_column_type_suggestions(pd.DataFrame({"value": ["1", "2"]}), sample_limit=sample_limit)
-            raise AssertionError("Should reject non-positive sample limits")
+            raise AssertionError("Should reject invalid sample limits")
         except ValueError:
             pass
-    print("  [PASS] Rejects non-positive auto-detection sample limits")
+    print("  [PASS] Rejects invalid auto-detection sample limits")
 
     # 4. All-categorical dataset with special XML/HTML characters
     df_cat = pd.DataFrame({
