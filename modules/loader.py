@@ -125,6 +125,9 @@ def detect_column_type_suggestions(df: pd.DataFrame, sample_limit: int = 5000) -
     Bonus Feature: Automatic data type detection.
     Finds object/string columns that are mostly numeric or mostly datetime values.
     """
+    if sample_limit < 1:
+        raise ValueError("sample_limit must be a positive integer.")
+
     suggestions = []
     text_cols = df.select_dtypes(include=["object", "string"]).columns.tolist()
     for col in text_cols:

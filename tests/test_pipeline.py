@@ -286,7 +286,16 @@ def run_edge_case_and_error_handling_tests() -> dict:
     except ValueError:
         print("  [PASS] Rejects empty file safely")
 
-    # 3. All-categorical dataset with special XML/HTML characters
+    # 3. Invalid auto-detection sample limits
+    for sample_limit in (0, -1):
+        try:
+            detect_column_type_suggestions(pd.DataFrame({"value": ["1", "2"]}), sample_limit=sample_limit)
+            raise AssertionError("Should reject non-positive sample limits")
+        except ValueError:
+            pass
+    print("  [PASS] Rejects non-positive auto-detection sample limits")
+
+    # 4. All-categorical dataset with special XML/HTML characters
     df_cat = pd.DataFrame({
         "City & Region": ["Cairo <EG>", "Alex & Coast", "Cairo <EG>", "Giza"],
         "Tier": ["A", "B", "A", "C"],
@@ -297,7 +306,7 @@ def run_edge_case_and_error_handling_tests() -> dict:
     assert pdf_bytes[:4] == b"%PDF"
     print("  [PASS] Handles 0-numerical-column datasets & XML/HTML special chars in PDF/HTML")
 
-    # 4. High-cardinality safeguard on One-Hot Encoding
+    # 5. High-cardinality safeguard on One-Hot Encoding
     df_hc = pd.DataFrame({"HighCard": [f"Val_{i}" for i in range(120)], "Num": np.arange(120)})
     try:
         apply_one_hot_encoding(df_hc, columns=["HighCard"], max_cardinality=50)
