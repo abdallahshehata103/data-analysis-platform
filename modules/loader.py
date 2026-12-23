@@ -125,7 +125,11 @@ def detect_column_type_suggestions(df: pd.DataFrame, sample_limit: int = 5000) -
     Bonus Feature: Automatic data type detection.
     Finds object/string columns that are mostly numeric or mostly datetime values.
     """
-    if sample_limit < 1:
+    if (
+        isinstance(sample_limit, (bool, np.bool_))
+        or not isinstance(sample_limit, (int, np.integer))
+        or sample_limit < 1
+    ):
         raise ValueError("sample_limit must be a positive integer.")
 
     suggestions = []
