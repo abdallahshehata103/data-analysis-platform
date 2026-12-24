@@ -214,6 +214,12 @@ def handle_missing_values(
     }
     return cleaned, summary
 
+# RESET DATA
+def reset_dataset(original_df):
+    """
+    Restore the dataset to its original state.
+    """
+    return original_df.copy(deep=True)
 
 # =========================================================
 # 2. DUPLICATE DETECTION & REMOVAL
