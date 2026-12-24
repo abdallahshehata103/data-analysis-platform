@@ -560,6 +560,16 @@ def generate_auto_visual_suite(df: pd.DataFrame) -> Dict[str, go.Figure]:
     return charts
 
 
+from cleaner import reset_dataset
+
+if st.button("Reset Dataset"):
+    st.session_state.df = reset_dataset(
+        st.session_state.original_df
+    )
+
+    st.success("Dataset restored successfully!")
+    st.rerun()
+
 # =========================================================
 # CACHING, SESSION STATE & INTERACTIVE FILTERS
 # =========================================================
